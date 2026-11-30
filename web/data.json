@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29 21:05:49",
+  "last_updated": "2026-11-30 09:06:28",
   "trends": [
     {
       "keyword": "mike mccarthy",
@@ -30,25 +30,18 @@
       "timestamp": "2026-11-27 09:17:54"
     },
     {
-      "keyword": "anthropic stock",
-      "score": 10000000,
-      "traffic_numeric": 2000000,
-      "category": "金融/商业",
-      "timestamp": "2026-11-25 09:23:59"
-    },
-    {
-      "keyword": "gta 6 reviews",
-      "score": 10000000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-11-24 00:25:59"
-    },
-    {
       "keyword": "chiefs vs bills",
       "score": 8000000,
       "traffic_numeric": 2000000,
       "category": "体育",
       "timestamp": "2026-11-28 20:45:11"
+    },
+    {
+      "keyword": "anthropic stock",
+      "score": 8000000,
+      "traffic_numeric": 2000000,
+      "category": "金融/商业",
+      "timestamp": "2026-11-25 09:23:59"
     },
     {
       "keyword": "packers vs rams",
@@ -86,6 +79,13 @@
       "timestamp": "2026-11-27 21:49:31"
     },
     {
+      "keyword": "gta 6 reviews",
+      "score": 5000000,
+      "traffic_numeric": 5000000,
+      "category": "其他",
+      "timestamp": "2026-11-24 00:25:59"
+    },
+    {
       "keyword": "michigan vs ohio state",
       "score": 5000000,
       "traffic_numeric": 2000000,
@@ -93,11 +93,11 @@
       "timestamp": "2026-11-29 21:05:49"
     },
     {
-      "keyword": "maxx morando",
+      "keyword": "aaron rodgers news",
       "score": 5000000,
-      "traffic_numeric": 1000000,
+      "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-11-26 09:08:35"
+      "timestamp": "2026-11-30 09:06:28"
     },
     {
       "keyword": "walmart thanksgiving hours",
@@ -107,11 +107,18 @@
       "timestamp": "2026-11-27 09:17:54"
     },
     {
-      "keyword": "tom jackson",
-      "score": 4000000,
+      "keyword": "maxx morando",
+      "score": 4500000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-11-26 22:10:03"
+      "timestamp": "2026-11-26 09:08:35"
+    },
+    {
+      "keyword": "bronson reed",
+      "score": 4500000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-11-30 09:06:28"
     },
     {
       "keyword": "black friday deals",
@@ -121,11 +128,11 @@
       "timestamp": "2026-11-28 08:40:28"
     },
     {
-      "keyword": "bronson reed",
+      "keyword": "tom jackson",
       "score": 3500000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-11-29 21:05:49"
+      "timestamp": "2026-11-26 22:10:03"
     },
     {
       "keyword": "is walmart open on thanksgiving",
@@ -133,6 +140,13 @@
       "traffic_numeric": 2000000,
       "category": "其他",
       "timestamp": "2026-11-26 22:10:03"
+    },
+    {
+      "keyword": "auburn vs alabama",
+      "score": 3000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-11-30 09:06:28"
     },
     {
       "keyword": "iowa lead detonation",
@@ -149,25 +163,11 @@
       "timestamp": "2026-11-29 21:05:49"
     },
     {
-      "keyword": "fiona the hippo",
-      "score": 3000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-11-24 10:30:52"
-    },
-    {
       "keyword": "bengals vs commanders",
       "score": 3000000,
       "traffic_numeric": 1000000,
       "category": "体育",
       "timestamp": "2026-11-25 09:23:59"
-    },
-    {
-      "keyword": "vikings vs 49ers",
-      "score": 2500000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-11-24 10:30:52"
     },
     {
       "keyword": "hbo max black friday",
@@ -184,13 +184,6 @@
       "timestamp": "2026-11-28 20:45:11"
     },
     {
-      "keyword": "joseph zada",
-      "score": 2200000,
-      "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-11-24 00:25:59"
-    },
-    {
       "keyword": "miss universe 2026",
       "score": 2200000,
       "traffic_numeric": 500000,
@@ -205,18 +198,25 @@
       "timestamp": "2026-11-26 09:08:35"
     },
     {
-      "keyword": "robert pattinson",
+      "keyword": "joseph zada",
       "score": 2000000,
       "traffic_numeric": 2000000,
       "category": "其他",
-      "timestamp": "2026-11-23 08:22:15"
+      "timestamp": "2026-11-24 00:25:59"
+    },
+    {
+      "keyword": "vikings vs 49ers",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-11-24 10:30:52"
     }
   ],
   "category_stats": {
-    "其他": 92,
-    "体育": 68,
+    "其他": 95,
+    "体育": 64,
     "科技/AI": 10,
-    "娱乐/生活": 5,
+    "娱乐/生活": 4,
     "金融/商业": 2
   },
   "insights": [

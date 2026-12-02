@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 03:20:25",
+  "last_updated": "2026-12-02 03:39:07",
   "trends": [
     {
       "keyword": "mike mccarthy",
@@ -44,6 +44,13 @@
       "timestamp": "2026-11-28 20:45:11"
     },
     {
+      "keyword": "bronson reed",
+      "score": 6500000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-02 03:39:07"
+    },
+    {
       "keyword": "packers vs rams",
       "score": 6050000,
       "traffic_numeric": 2000000,
@@ -65,25 +72,18 @@
       "timestamp": "2026-11-27 21:49:31"
     },
     {
-      "keyword": "anthropic stock",
-      "score": 6000000,
-      "traffic_numeric": 2000000,
-      "category": "金融/商业",
-      "timestamp": "2026-11-25 09:23:59"
-    },
-    {
-      "keyword": "bronson reed",
-      "score": 5500000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-01 03:20:25"
-    },
-    {
       "keyword": "aaron rodgers",
       "score": 5100000,
       "traffic_numeric": 2000000,
       "category": "其他",
       "timestamp": "2026-11-27 21:49:31"
+    },
+    {
+      "keyword": "walmart thanksgiving hours",
+      "score": 5000000,
+      "traffic_numeric": 5000000,
+      "category": "其他",
+      "timestamp": "2026-11-27 09:17:54"
     },
     {
       "keyword": "walmart",
@@ -100,20 +100,6 @@
       "timestamp": "2026-11-29 21:05:49"
     },
     {
-      "keyword": "walmart thanksgiving hours",
-      "score": 5000000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-11-27 09:17:54"
-    },
-    {
-      "keyword": "maxx morando",
-      "score": 4000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-11-26 09:08:35"
-    },
-    {
       "keyword": "black friday deals",
       "score": 3500000,
       "traffic_numeric": 2000000,
@@ -128,13 +114,6 @@
       "timestamp": "2026-11-26 22:10:03"
     },
     {
-      "keyword": "bengals vs commanders",
-      "score": 3000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-11-25 09:23:59"
-    },
-    {
       "keyword": "auburn vs alabama",
       "score": 3000000,
       "traffic_numeric": 1000000,
@@ -142,7 +121,7 @@
       "timestamp": "2026-11-30 09:06:28"
     },
     {
-      "keyword": "tom jackson",
+      "keyword": "iowa lead detonation",
       "score": 3000000,
       "traffic_numeric": 1000000,
       "category": "其他",
@@ -156,11 +135,11 @@
       "timestamp": "2026-11-29 21:05:49"
     },
     {
-      "keyword": "iowa lead detonation",
-      "score": 3000000,
+      "keyword": "maxx morando",
+      "score": 2500000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-11-26 22:10:03"
+      "timestamp": "2026-11-26 09:08:35"
     },
     {
       "keyword": "hbo max black friday",
@@ -177,11 +156,11 @@
       "timestamp": "2026-11-28 20:45:11"
     },
     {
-      "keyword": "miss universe 2026",
+      "keyword": "mike love",
       "score": 2200000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-11-26 22:10:03"
+      "timestamp": "2026-12-02 03:39:07"
     },
     {
       "keyword": "seahawks vs 49ers",
@@ -198,25 +177,46 @@
       "timestamp": "2026-11-26 09:08:35"
     },
     {
-      "keyword": "ezra frech",
+      "keyword": "cyber monday deals",
       "score": 2000000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-11-26 09:08:35"
+      "timestamp": "2026-12-02 03:39:07"
     },
     {
-      "keyword": "how many earthquakes in california today",
+      "keyword": "miss universe 2026",
+      "score": 2000000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-11-26 22:10:03"
+    },
+    {
+      "keyword": "panthers vs buccaneers",
       "score": 2000000,
       "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-11-29 08:00:27"
+      "category": "体育",
+      "timestamp": "2026-12-01 03:20:25"
+    },
+    {
+      "keyword": "michael caine",
+      "score": 2000000,
+      "traffic_numeric": 2000000,
+      "category": "科技/AI",
+      "timestamp": "2026-12-02 03:39:07"
+    },
+    {
+      "keyword": "nfl",
+      "score": 2000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-11-26 22:10:03"
     }
   ],
   "category_stats": {
-    "其他": 93,
-    "体育": 69,
-    "科技/AI": 11,
-    "娱乐/生活": 5,
+    "其他": 90,
+    "体育": 66,
+    "科技/AI": 10,
+    "娱乐/生活": 4,
     "金融/商业": 2
   },
   "insights": [

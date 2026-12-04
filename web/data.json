@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 08:24:52",
+  "last_updated": "2026-12-04 08:10:15",
   "trends": [
     {
       "keyword": "mike mccarthy",
@@ -17,7 +17,7 @@
     },
     {
       "keyword": "eagles vs cowboys",
-      "score": 13000000,
+      "score": 12000000,
       "traffic_numeric": 2000000,
       "category": "体育",
       "timestamp": "2026-11-29 21:05:49"
@@ -30,25 +30,18 @@
       "timestamp": "2026-12-01 03:20:25"
     },
     {
+      "keyword": "bronson reed",
+      "score": 8500000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-04 08:10:15"
+    },
+    {
       "keyword": "chiefs vs bills",
       "score": 8000000,
       "traffic_numeric": 2000000,
       "category": "体育",
       "timestamp": "2026-11-28 20:45:11"
-    },
-    {
-      "keyword": "bronson reed",
-      "score": 7500000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-03 08:24:51"
-    },
-    {
-      "keyword": "thanksgiving 2026",
-      "score": 7000001,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-11-27 09:17:54"
     },
     {
       "keyword": "macys",
@@ -58,32 +51,18 @@
       "timestamp": "2026-11-28 20:45:11"
     },
     {
-      "keyword": "packers vs rams",
+      "keyword": "warren buffett",
       "score": 6000000,
       "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-11-27 09:17:54"
+      "category": "其他",
+      "timestamp": "2026-12-04 08:10:15"
     },
     {
-      "keyword": "bears vs lions",
+      "keyword": "michael caine",
       "score": 6000000,
       "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-11-27 21:49:31"
-    },
-    {
-      "keyword": "walmart",
-      "score": 5000000,
-      "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-11-27 21:49:31"
-    },
-    {
-      "keyword": "walmart thanksgiving hours",
-      "score": 5000000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-11-27 09:17:54"
+      "category": "科技/AI",
+      "timestamp": "2026-12-04 08:10:15"
     },
     {
       "keyword": "michigan vs ohio state",
@@ -93,25 +72,25 @@
       "timestamp": "2026-11-29 21:05:49"
     },
     {
-      "keyword": "michael caine",
-      "score": 4000000,
-      "traffic_numeric": 2000000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-03 08:24:51"
+      "keyword": "walmart thanksgiving hours",
+      "score": 5000000,
+      "traffic_numeric": 5000000,
+      "category": "其他",
+      "timestamp": "2026-11-27 09:17:54"
     },
     {
-      "keyword": "aaron rodgers",
+      "keyword": "bears vs lions",
+      "score": 4000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-11-27 21:49:31"
+    },
+    {
+      "keyword": "walmart",
       "score": 4000000,
       "traffic_numeric": 2000000,
       "category": "其他",
       "timestamp": "2026-11-27 21:49:31"
-    },
-    {
-      "keyword": "warren buffett",
-      "score": 4000000,
-      "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-12-03 08:24:51"
     },
     {
       "keyword": "black friday deals",
@@ -128,20 +107,6 @@
       "timestamp": "2026-11-30 09:06:28"
     },
     {
-      "keyword": "is walmart open on thanksgiving",
-      "score": 3000000,
-      "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-11-26 22:10:03"
-    },
-    {
-      "keyword": "nfl games today",
-      "score": 3000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-11-29 21:05:49"
-    },
-    {
       "keyword": "hbo max black friday",
       "score": 2400000,
       "traffic_numeric": 500000,
@@ -149,11 +114,11 @@
       "timestamp": "2026-11-29 21:05:49"
     },
     {
-      "keyword": "andy taylor",
-      "score": 2400000,
-      "traffic_numeric": 500000,
+      "keyword": "southern california floods",
+      "score": 2200000,
+      "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-11-28 20:45:11"
+      "timestamp": "2026-12-04 08:10:15"
     },
     {
       "keyword": "mike love",
@@ -170,25 +135,18 @@
       "timestamp": "2026-12-01 03:20:25"
     },
     {
-      "keyword": "how many earthquakes in california today",
+      "keyword": "andy taylor",
+      "score": 2000000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-11-28 20:45:11"
+    },
+    {
+      "keyword": "aaron rodgers",
       "score": 2000000,
       "traffic_numeric": 2000000,
       "category": "其他",
-      "timestamp": "2026-11-29 08:00:27"
-    },
-    {
-      "keyword": "iowa lead detonation",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-11-26 22:10:03"
-    },
-    {
-      "keyword": "cyber monday deals",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-02 03:39:07"
+      "timestamp": "2026-11-27 21:49:31"
     },
     {
       "keyword": "panthers vs buccaneers",
@@ -198,26 +156,68 @@
       "timestamp": "2026-12-01 03:20:25"
     },
     {
-      "keyword": "southern california floods",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-03 08:24:51"
-    },
-    {
-      "keyword": "nfl",
+      "keyword": "packers vs rams",
       "score": 2000000,
       "traffic_numeric": 2000000,
       "category": "体育",
-      "timestamp": "2026-11-26 22:10:03"
+      "timestamp": "2026-11-27 09:17:54"
+    },
+    {
+      "keyword": "spotify wrapped",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "科技/AI",
+      "timestamp": "2026-12-04 08:10:15"
+    },
+    {
+      "keyword": "cyber monday deals",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-02 03:39:07"
+    },
+    {
+      "keyword": "texas vs texas a&m",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-11-28 20:45:11"
+    },
+    {
+      "keyword": "how many earthquakes in california today",
+      "score": 2000000,
+      "traffic_numeric": 2000000,
+      "category": "其他",
+      "timestamp": "2026-11-29 08:00:27"
+    },
+    {
+      "keyword": "ibuprofen recall",
+      "score": 1800000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-01 03:20:25"
+    },
+    {
+      "keyword": "haloti ngata",
+      "score": 1700000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-04 08:10:15"
+    },
+    {
+      "keyword": "target",
+      "score": 1500000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-11-27 21:49:31"
     }
   ],
   "category_stats": {
-    "其他": 87,
-    "体育": 63,
+    "其他": 77,
+    "体育": 57,
     "科技/AI": 10,
     "娱乐/生活": 3,
-    "金融/商业": 1
+    "金融/商业": 2
   },
   "insights": [
     {

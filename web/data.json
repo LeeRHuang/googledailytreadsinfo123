@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-04 21:20:25",
+  "last_updated": "2026-12-05 08:38:27",
   "trends": [
-    {
-      "keyword": "broncos vs steelers",
-      "score": 16000000,
-      "traffic_numeric": 5000000,
-      "category": "体育",
-      "timestamp": "2026-11-29 08:00:27"
-    },
     {
       "keyword": "mike mccarthy",
       "score": 12000000,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-11-29 21:05:49"
+    },
+    {
+      "keyword": "broncos vs steelers",
+      "score": 11000000,
+      "traffic_numeric": 5000000,
+      "category": "体育",
+      "timestamp": "2026-11-29 08:00:27"
     },
     {
       "keyword": "aaron rodgers news",
@@ -23,11 +23,18 @@
       "timestamp": "2026-12-01 03:20:25"
     },
     {
-      "keyword": "eagles vs cowboys",
+      "keyword": "warren buffett",
       "score": 10000000,
       "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-11-29 21:05:49"
+      "category": "其他",
+      "timestamp": "2026-12-05 08:38:27"
+    },
+    {
+      "keyword": "michael caine",
+      "score": 10000000,
+      "traffic_numeric": 2000000,
+      "category": "科技/AI",
+      "timestamp": "2026-12-05 08:38:27"
     },
     {
       "keyword": "bronson reed",
@@ -37,32 +44,11 @@
       "timestamp": "2026-12-04 08:10:15"
     },
     {
-      "keyword": "michael caine",
+      "keyword": "eagles vs cowboys",
       "score": 8000000,
-      "traffic_numeric": 2000000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-04 21:20:24"
-    },
-    {
-      "keyword": "warren buffett",
-      "score": 8000000,
-      "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-12-04 21:20:24"
-    },
-    {
-      "keyword": "chiefs vs bills",
-      "score": 6000000,
       "traffic_numeric": 2000000,
       "category": "体育",
-      "timestamp": "2026-11-28 20:45:11"
-    },
-    {
-      "keyword": "macys",
-      "score": 5000002,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-11-28 20:45:11"
+      "timestamp": "2026-11-29 21:05:49"
     },
     {
       "keyword": "michigan vs ohio state",
@@ -72,11 +58,18 @@
       "timestamp": "2026-11-29 21:05:49"
     },
     {
+      "keyword": "chiefs vs bills",
+      "score": 4000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-11-28 20:45:11"
+    },
+    {
       "keyword": "spotify wrapped",
-      "score": 3000000,
+      "score": 4000000,
       "traffic_numeric": 1000000,
       "category": "科技/AI",
-      "timestamp": "2026-12-04 21:20:24"
+      "timestamp": "2026-12-05 08:38:27"
     },
     {
       "keyword": "auburn vs alabama",
@@ -86,18 +79,18 @@
       "timestamp": "2026-11-30 09:06:28"
     },
     {
-      "keyword": "black friday deals",
+      "keyword": "chiefs vs rams",
       "score": 3000000,
-      "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-11-28 08:40:28"
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-05 08:38:27"
     },
     {
       "keyword": "southern california floods",
-      "score": 2400000,
+      "score": 2600000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-04 21:20:24"
+      "timestamp": "2026-12-05 08:38:27"
     },
     {
       "keyword": "mike love",
@@ -107,11 +100,11 @@
       "timestamp": "2026-12-02 03:39:07"
     },
     {
-      "keyword": "hbo max black friday",
+      "keyword": "burger king snoopy meal",
       "score": 2200000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-11-29 21:05:49"
+      "timestamp": "2026-12-05 08:38:27"
     },
     {
       "keyword": "seahawks vs 49ers",
@@ -121,53 +114,11 @@
       "timestamp": "2026-12-01 03:20:25"
     },
     {
-      "keyword": "bears vs lions",
-      "score": 2000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-11-27 21:49:31"
-    },
-    {
-      "keyword": "aaron rodgers",
+      "keyword": "black friday deals",
       "score": 2000000,
       "traffic_numeric": 2000000,
       "category": "其他",
-      "timestamp": "2026-11-27 21:49:31"
-    },
-    {
-      "keyword": "panthers vs buccaneers",
-      "score": 2000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-01 03:20:25"
-    },
-    {
-      "keyword": "chiefs vs rams",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-04 21:20:24"
-    },
-    {
-      "keyword": "cyber monday deals",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-02 03:39:07"
-    },
-    {
-      "keyword": "texas vs texas a&m",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-11-28 20:45:11"
-    },
-    {
-      "keyword": "walmart",
-      "score": 2000000,
-      "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-11-27 21:49:31"
+      "timestamp": "2026-11-28 08:40:28"
     },
     {
       "keyword": "how many earthquakes in california today",
@@ -177,6 +128,41 @@
       "timestamp": "2026-11-29 08:00:27"
     },
     {
+      "keyword": "texas vs texas a&m",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-11-28 20:45:11"
+    },
+    {
+      "keyword": "panthers vs buccaneers",
+      "score": 2000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-01 03:20:25"
+    },
+    {
+      "keyword": "hbo max black friday",
+      "score": 2000000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-11-29 21:05:49"
+    },
+    {
+      "keyword": "chi mcbride",
+      "score": 2000000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-05 08:38:27"
+    },
+    {
+      "keyword": "cyber monday deals",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-02 03:39:07"
+    },
+    {
       "keyword": "haloti ngata",
       "score": 1700000,
       "traffic_numeric": 500000,
@@ -184,46 +170,54 @@
       "timestamp": "2026-12-04 08:10:15"
     },
     {
-      "keyword": "burger king snoopy meal",
-      "score": 1700000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-04 21:20:24"
-    },
-    {
       "keyword": "ibuprofen recall",
-      "score": 1700000,
+      "score": 1500000,
       "traffic_numeric": 500000,
       "category": "其他",
       "timestamp": "2026-12-01 03:20:25"
     },
     {
-      "keyword": "chi mcbride",
-      "score": 1500000,
+      "keyword": "hunting wives",
+      "score": 1400000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-04 21:20:24"
+      "timestamp": "2026-12-02 03:39:07"
     },
     {
-      "keyword": "andy taylor",
-      "score": 1500000,
+      "keyword": "trump accounts",
+      "score": 1400000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-11-28 20:45:11"
+      "timestamp": "2026-12-02 03:39:07"
+    },
+    {
+      "keyword": "social security benefits",
+      "score": 1200000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-03 08:24:51"
+    },
+    {
+      "keyword": "best budget phone",
+      "score": 1100000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-01 03:20:25"
+    },
+    {
+      "keyword": "nfl games today",
+      "score": 1000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-11-29 21:05:49"
     }
   ],
   "category_stats": {
-    "其他": 73,
-    "体育": 57,
-    "科技/AI": 12,
-    "娱乐/生活": 3,
-    "金融/商业": 2
+    "其他": 69,
+    "体育": 54,
+    "科技/AI": 14,
+    "金融/商业": 3,
+    "娱乐/生活": 3
   },
-  "insights": [
-    {
-      "title": "季节性效率/计划应用",
-      "context": "新年计划相关关键词搜索量激增。",
-      "suggestion": "开发带有社交对赌性质的‘新年目标达成’应用，通过押金模式强制用户坚持习惯。"
-    }
-  ]
+  "insights": []
 }

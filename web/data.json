@@ -1,33 +1,33 @@
 {
-  "last_updated": "2026-12-08 19:17:22",
+  "last_updated": "2026-12-09 12:11:55",
   "trends": [
     {
       "keyword": "warren buffett",
-      "score": 25000000,
+      "score": 23000000,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-08 19:17:22"
     },
     {
       "keyword": "michael caine",
-      "score": 20000000,
+      "score": 18000000,
       "traffic_numeric": 2000000,
       "category": "科技/AI",
       "timestamp": "2026-12-08 02:46:59"
     },
     {
       "keyword": "southern california floods",
-      "score": 6600000,
+      "score": 5600000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-08 02:46:59"
     },
     {
       "keyword": "bitcoin",
-      "score": 5000000,
+      "score": 5500000,
       "traffic_numeric": 1000000,
       "category": "金融/商业",
-      "timestamp": "2026-12-08 19:17:22"
+      "timestamp": "2026-12-09 12:11:55"
     },
     {
       "keyword": "nidal hasan",
@@ -37,18 +37,18 @@
       "timestamp": "2026-12-08 02:46:59"
     },
     {
-      "keyword": "chi mcbride",
-      "score": 4000000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-07 09:12:47"
-    },
-    {
       "keyword": "chiefs vs rams",
       "score": 4000000,
       "traffic_numeric": 1000000,
       "category": "体育",
       "timestamp": "2026-12-05 20:55:43"
+    },
+    {
+      "keyword": "chi mcbride",
+      "score": 4000000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-07 09:12:47"
     },
     {
       "keyword": "spotify wrapped",
@@ -58,6 +58,13 @@
       "timestamp": "2026-12-05 08:38:27"
     },
     {
+      "keyword": "lil wayne",
+      "score": 3700000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-09 12:11:55"
+    },
+    {
       "keyword": "texas vs georgia",
       "score": 3200000,
       "traffic_numeric": 2000000,
@@ -65,25 +72,18 @@
       "timestamp": "2026-12-06 21:11:28"
     },
     {
+      "keyword": "cowboys vs seahawks",
+      "score": 3000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-09 12:11:55"
+    },
+    {
       "keyword": "burger king snoopy meal",
-      "score": 3200000,
+      "score": 3000000,
       "traffic_numeric": 500000,
       "category": "其他",
       "timestamp": "2026-12-06 21:11:28"
-    },
-    {
-      "keyword": "lil wayne",
-      "score": 3200000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-08 19:17:22"
-    },
-    {
-      "keyword": "bronson reed",
-      "score": 3000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-04 08:10:15"
     },
     {
       "keyword": "marlyne barrett",
@@ -93,18 +93,18 @@
       "timestamp": "2026-12-08 19:17:22"
     },
     {
+      "keyword": "bronson reed",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-04 08:10:15"
+    },
+    {
       "keyword": "bills vs patriots",
       "score": 2000000,
       "traffic_numeric": 1000000,
       "category": "体育",
       "timestamp": "2026-12-08 02:46:59"
-    },
-    {
-      "keyword": "cowboys vs seahawks",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-08 19:17:22"
     },
     {
       "keyword": "texans vs steelers",
@@ -114,6 +114,13 @@
       "timestamp": "2026-12-08 02:46:59"
     },
     {
+      "keyword": "pride and prejudice 2026",
+      "score": 1950000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-09 12:11:55"
+    },
+    {
       "keyword": "tornado watch",
       "score": 1800000,
       "traffic_numeric": 1000000,
@@ -121,25 +128,18 @@
       "timestamp": "2026-12-07 09:12:47"
     },
     {
-      "keyword": "haloti ngata",
-      "score": 1500000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-04 08:10:15"
-    },
-    {
-      "keyword": "pride and prejudice 2026",
-      "score": 1450000,
-      "traffic_numeric": 200000,
-      "category": "其他",
-      "timestamp": "2026-12-08 19:17:22"
-    },
-    {
       "keyword": "bitcoin price",
       "score": 1400000,
       "traffic_numeric": 500000,
       "category": "金融/商业",
       "timestamp": "2026-12-06 08:24:40"
+    },
+    {
+      "keyword": "jacky liang",
+      "score": 1300000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-09 12:11:55"
     },
     {
       "keyword": "john wayne",
@@ -163,13 +163,6 @@
       "timestamp": "2026-12-08 02:46:59"
     },
     {
-      "keyword": "wake forest vs miami fl",
-      "score": 1000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-05 20:55:43"
-    },
-    {
       "keyword": "wake forest vs miami",
       "score": 1000000,
       "traffic_numeric": 1000000,
@@ -177,18 +170,32 @@
       "timestamp": "2026-12-06 08:24:40"
     },
     {
-      "keyword": "49ers vs giants",
+      "keyword": "wake forest vs miami fl",
+      "score": 1000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-05 20:55:43"
+    },
+    {
+      "keyword": "jaguars vs bears",
       "score": 1000000,
       "traffic_numeric": 500000,
       "category": "体育",
       "timestamp": "2026-12-07 09:12:47"
     },
     {
-      "keyword": "social security benefits",
+      "keyword": "haloti ngata",
       "score": 1000000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-03 08:24:51"
+      "timestamp": "2026-12-04 08:10:15"
+    },
+    {
+      "keyword": "texas tech vs utah",
+      "score": 1000000,
+      "traffic_numeric": 500000,
+      "category": "科技/AI",
+      "timestamp": "2026-12-05 20:55:43"
     },
     {
       "keyword": "heat vs pacers",
@@ -198,26 +205,25 @@
       "timestamp": "2026-12-08 02:46:59"
     },
     {
-      "keyword": "cyber monday deals",
+      "keyword": "celtics vs hawks",
       "score": 1000000,
       "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-02 03:39:07"
-    },
-    {
-      "keyword": "kyle kennedy injury",
-      "score": 1000000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-04 08:10:15"
+      "category": "体育",
+      "timestamp": "2026-12-09 12:11:55"
     }
   ],
   "category_stats": {
-    "其他": 69,
-    "体育": 43,
+    "其他": 68,
+    "体育": 41,
     "科技/AI": 13,
-    "金融/商业": 3,
-    "娱乐/生活": 3
+    "娱乐/生活": 4,
+    "金融/商业": 3
   },
-  "insights": []
+  "insights": [
+    {
+      "title": "季节性效率/计划应用",
+      "context": "新年计划相关关键词搜索量激增。",
+      "suggestion": "开发带有社交对赌性质的‘新年目标达成’应用，通过押金模式强制用户坚持习惯。"
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 12:11:55",
+  "last_updated": "2026-12-10 03:51:27",
   "trends": [
     {
       "keyword": "warren buffett",
@@ -37,6 +37,13 @@
       "timestamp": "2026-12-08 02:46:59"
     },
     {
+      "keyword": "lil wayne",
+      "score": 4200000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-10 03:51:27"
+    },
+    {
       "keyword": "chiefs vs rams",
       "score": 4000000,
       "traffic_numeric": 1000000,
@@ -56,13 +63,6 @@
       "traffic_numeric": 1000000,
       "category": "科技/AI",
       "timestamp": "2026-12-05 08:38:27"
-    },
-    {
-      "keyword": "lil wayne",
-      "score": 3700000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-09 12:11:55"
     },
     {
       "keyword": "texas vs georgia",
@@ -87,10 +87,10 @@
     },
     {
       "keyword": "marlyne barrett",
-      "score": 2200000,
+      "score": 2700000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-08 19:17:22"
+      "timestamp": "2026-12-10 03:51:27"
     },
     {
       "keyword": "bronson reed",
@@ -121,6 +121,13 @@
       "timestamp": "2026-12-09 12:11:55"
     },
     {
+      "keyword": "jacky liang",
+      "score": 1800000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-10 03:51:27"
+    },
+    {
       "keyword": "tornado watch",
       "score": 1800000,
       "traffic_numeric": 1000000,
@@ -133,13 +140,6 @@
       "traffic_numeric": 500000,
       "category": "金融/商业",
       "timestamp": "2026-12-06 08:24:40"
-    },
-    {
-      "keyword": "jacky liang",
-      "score": 1300000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-09 12:11:55"
     },
     {
       "keyword": "john wayne",
@@ -163,39 +163,25 @@
       "timestamp": "2026-12-08 02:46:59"
     },
     {
-      "keyword": "wake forest vs miami",
-      "score": 1000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-06 08:24:40"
-    },
-    {
-      "keyword": "wake forest vs miami fl",
-      "score": 1000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-05 20:55:43"
-    },
-    {
-      "keyword": "jaguars vs bears",
-      "score": 1000000,
-      "traffic_numeric": 500000,
-      "category": "体育",
-      "timestamp": "2026-12-07 09:12:47"
-    },
-    {
-      "keyword": "haloti ngata",
+      "keyword": "kyle kennedy injury",
       "score": 1000000,
       "traffic_numeric": 500000,
       "category": "其他",
       "timestamp": "2026-12-04 08:10:15"
     },
     {
-      "keyword": "texas tech vs utah",
+      "keyword": "apple music replay",
+      "score": 1000000,
+      "traffic_numeric": 200000,
+      "category": "科技/AI",
+      "timestamp": "2026-12-07 09:12:47"
+    },
+    {
+      "keyword": "49ers vs giants",
       "score": 1000000,
       "traffic_numeric": 500000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-05 20:55:43"
+      "category": "体育",
+      "timestamp": "2026-12-07 09:12:47"
     },
     {
       "keyword": "heat vs pacers",
@@ -205,19 +191,33 @@
       "timestamp": "2026-12-08 02:46:59"
     },
     {
-      "keyword": "celtics vs hawks",
+      "keyword": "arsenal vs real madrid",
       "score": 1000000,
       "traffic_numeric": 1000000,
       "category": "体育",
-      "timestamp": "2026-12-09 12:11:55"
+      "timestamp": "2026-12-10 03:51:27"
+    },
+    {
+      "keyword": "texas tech vs utah",
+      "score": 1000000,
+      "traffic_numeric": 500000,
+      "category": "科技/AI",
+      "timestamp": "2026-12-05 20:55:43"
+    },
+    {
+      "keyword": "haloti ngata",
+      "score": 1000000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-04 08:10:15"
     }
   ],
   "category_stats": {
-    "其他": 68,
-    "体育": 41,
+    "其他": 77,
+    "体育": 43,
     "科技/AI": 13,
-    "娱乐/生活": 4,
-    "金融/商业": 3
+    "金融/商业": 4,
+    "娱乐/生活": 4
   },
   "insights": [
     {

@@ -1,44 +1,44 @@
 {
-  "last_updated": "2026-12-11 15:59:30",
+  "last_updated": "2026-12-12 10:10:41",
   "trends": [
     {
       "keyword": "warren buffett",
-      "score": 19000000,
+      "score": 15000000,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-08 19:17:22"
     },
     {
       "keyword": "michael caine",
-      "score": 14000000,
+      "score": 10000000,
       "traffic_numeric": 2000000,
       "category": "科技/AI",
       "timestamp": "2026-12-08 02:46:59"
     },
     {
       "keyword": "bitcoin",
-      "score": 5500000,
+      "score": 5000000,
       "traffic_numeric": 1000000,
       "category": "金融/商业",
       "timestamp": "2026-12-09 12:11:55"
     },
     {
       "keyword": "nidal hasan",
-      "score": 4800000,
+      "score": 4500000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-08 02:46:59"
     },
     {
       "keyword": "southern california floods",
-      "score": 4400000,
+      "score": 4000000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-08 02:46:59"
     },
     {
       "keyword": "lil wayne",
-      "score": 4100000,
+      "score": 3700000,
       "traffic_numeric": 500000,
       "category": "其他",
       "timestamp": "2026-12-10 03:51:27"
@@ -51,18 +51,11 @@
       "timestamp": "2026-12-06 21:11:28"
     },
     {
-      "keyword": "chi mcbride",
+      "keyword": "vikings vs patriots",
       "score": 3000000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-07 09:12:47"
-    },
-    {
-      "keyword": "chiefs vs rams",
-      "score": 3000000,
-      "traffic_numeric": 1000000,
+      "traffic_numeric": 2000000,
       "category": "体育",
-      "timestamp": "2026-12-05 20:55:43"
+      "timestamp": "2026-12-12 10:10:41"
     },
     {
       "keyword": "cowboys vs seahawks",
@@ -86,27 +79,6 @@
       "timestamp": "2026-12-10 03:51:27"
     },
     {
-      "keyword": "spotify wrapped",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-05 08:38:27"
-    },
-    {
-      "keyword": "vikings vs patriots",
-      "score": 2000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-11 15:59:30"
-    },
-    {
-      "keyword": "burger king snoopy meal",
-      "score": 2000000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-06 21:11:28"
-    },
-    {
       "keyword": "bills vs patriots",
       "score": 2000000,
       "traffic_numeric": 1000000,
@@ -121,11 +93,18 @@
       "timestamp": "2026-12-08 02:46:59"
     },
     {
-      "keyword": "pride and prejudice 2026",
-      "score": 1900000,
+      "keyword": "chi mcbride",
+      "score": 2000000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-09 12:11:55"
+      "timestamp": "2026-12-07 09:12:47"
+    },
+    {
+      "keyword": "chivas vs cruz azul",
+      "score": 1900000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-12 10:10:41"
     },
     {
       "keyword": "tornado watch",
@@ -135,6 +114,41 @@
       "timestamp": "2026-12-07 09:12:47"
     },
     {
+      "keyword": "game awards 2026",
+      "score": 1700000,
+      "traffic_numeric": 1000000,
+      "category": "娱乐/生活",
+      "timestamp": "2026-12-12 10:10:41"
+    },
+    {
+      "keyword": "pride and prejudice 2026",
+      "score": 1700000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-09 12:11:55"
+    },
+    {
+      "keyword": "government shutdown",
+      "score": 1300000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-12 10:10:41"
+    },
+    {
+      "keyword": "netanyahu",
+      "score": 1200000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-12 10:10:41"
+    },
+    {
+      "keyword": "punch the monkey",
+      "score": 1200000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-12 10:10:41"
+    },
+    {
       "keyword": "alan jackson",
       "score": 1200000,
       "traffic_numeric": 500000,
@@ -142,18 +156,25 @@
       "timestamp": "2026-12-10 23:45:54"
     },
     {
-      "keyword": "bitcoin price",
-      "score": 1200000,
+      "keyword": "nicky hilton",
+      "score": 1150000,
       "traffic_numeric": 500000,
-      "category": "金融/商业",
-      "timestamp": "2026-12-06 08:24:40"
+      "category": "其他",
+      "timestamp": "2026-12-12 10:10:41"
     },
     {
-      "keyword": "hero world challenge",
+      "keyword": "don mclean",
       "score": 1100000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-06 21:11:28"
+      "timestamp": "2026-12-12 10:10:41"
+    },
+    {
+      "keyword": "frank miller",
+      "score": 1100000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-12 10:10:41"
     },
     {
       "keyword": "eagles vs cardinals",
@@ -163,18 +184,18 @@
       "timestamp": "2026-12-08 02:46:59"
     },
     {
-      "keyword": "arsenal vs real madrid",
-      "score": 1000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-10 03:51:27"
-    },
-    {
       "keyword": "49ers vs giants",
       "score": 1000000,
       "traffic_numeric": 500000,
       "category": "体育",
       "timestamp": "2026-12-07 09:12:47"
+    },
+    {
+      "keyword": "wake forest vs miami",
+      "score": 1000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-06 08:24:40"
     },
     {
       "keyword": "heat vs pacers",
@@ -184,39 +205,18 @@
       "timestamp": "2026-12-08 02:46:59"
     },
     {
-      "keyword": "apple music replay",
-      "score": 1000000,
-      "traffic_numeric": 200000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-07 09:12:47"
-    },
-    {
-      "keyword": "wake forest vs miami fl",
+      "keyword": "fury vs joshua",
       "score": 1000000,
       "traffic_numeric": 1000000,
       "category": "体育",
-      "timestamp": "2026-12-05 20:55:43"
-    },
-    {
-      "keyword": "texas tech vs utah",
-      "score": 1000000,
-      "traffic_numeric": 500000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-05 20:55:43"
-    },
-    {
-      "keyword": "jaguars vs bears",
-      "score": 1000000,
-      "traffic_numeric": 500000,
-      "category": "体育",
-      "timestamp": "2026-12-07 09:12:47"
+      "timestamp": "2026-12-12 10:10:41"
     }
   ],
   "category_stats": {
-    "其他": 77,
-    "体育": 41,
-    "科技/AI": 12,
-    "娱乐/生活": 8,
+    "其他": 72,
+    "体育": 39,
+    "娱乐/生活": 9,
+    "科技/AI": 8,
     "金融/商业": 3
   },
   "insights": [

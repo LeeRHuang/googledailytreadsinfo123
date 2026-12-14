@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-13 22:29:35",
+  "last_updated": "2026-12-14 15:08:24",
   "trends": [
     {
       "keyword": "warren buffett",
-      "score": 9000000,
+      "score": 7000000,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-08 19:17:22"
     },
     {
-      "keyword": "michael caine",
-      "score": 4000000,
-      "traffic_numeric": 2000000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-08 02:46:59"
+      "keyword": "punch the monkey",
+      "score": 4200000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-14 15:08:24"
     },
     {
       "keyword": "chivas vs cruz azul",
@@ -23,18 +23,11 @@
       "timestamp": "2026-12-13 22:29:35"
     },
     {
-      "keyword": "bitcoin",
-      "score": 3500000,
+      "keyword": "cowboys vs seahawks",
+      "score": 3000000,
       "traffic_numeric": 1000000,
-      "category": "金融/商业",
+      "category": "体育",
       "timestamp": "2026-12-09 12:11:55"
-    },
-    {
-      "keyword": "punch the monkey",
-      "score": 3200000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-13 22:29:35"
     },
     {
       "keyword": "vikings vs patriots",
@@ -44,13 +37,6 @@
       "timestamp": "2026-12-12 10:10:41"
     },
     {
-      "keyword": "cowboys vs seahawks",
-      "score": 3000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-09 12:11:55"
-    },
-    {
       "keyword": "jacky liang",
       "score": 2700000,
       "traffic_numeric": 500000,
@@ -58,46 +44,60 @@
       "timestamp": "2026-12-11 15:59:30"
     },
     {
-      "keyword": "lil wayne",
-      "score": 2500000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-10 03:51:27"
-    },
-    {
       "keyword": "don mclean",
-      "score": 2100000,
+      "score": 2600000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-13 22:29:35"
+      "timestamp": "2026-12-14 15:08:24"
     },
     {
-      "keyword": "nidal hasan",
-      "score": 2000000,
+      "keyword": "bitcoin",
+      "score": 2500000,
       "traffic_numeric": 1000000,
+      "category": "金融/商业",
+      "timestamp": "2026-12-09 12:11:55"
+    },
+    {
+      "keyword": "nicky hilton",
+      "score": 2150000,
+      "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-08 02:46:59"
+      "timestamp": "2026-12-14 15:08:24"
     },
     {
-      "keyword": "bills vs patriots",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-08 02:46:59"
-    },
-    {
-      "keyword": "texans vs steelers",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-08 02:46:59"
-    },
-    {
-      "keyword": "marlyne barrett",
+      "keyword": "lil wayne",
       "score": 2000000,
       "traffic_numeric": 500000,
       "category": "其他",
       "timestamp": "2026-12-10 03:51:27"
+    },
+    {
+      "keyword": "michael caine",
+      "score": 2000000,
+      "traffic_numeric": 2000000,
+      "category": "科技/AI",
+      "timestamp": "2026-12-08 02:46:59"
+    },
+    {
+      "keyword": "diego lopes",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-14 15:08:24"
+    },
+    {
+      "keyword": "bears vs dolphins",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-14 15:08:24"
+    },
+    {
+      "keyword": "jonbenet ramsey",
+      "score": 1750000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-14 15:08:24"
     },
     {
       "keyword": "game awards 2026",
@@ -107,11 +107,25 @@
       "timestamp": "2026-12-12 10:10:41"
     },
     {
-      "keyword": "nicky hilton",
-      "score": 1650000,
+      "keyword": "milwaukee mosque shooting",
+      "score": 1700000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-13 05:03:58"
+      "timestamp": "2026-12-14 15:08:24"
+    },
+    {
+      "keyword": "chiefs vs bengals",
+      "score": 1500000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-14 15:08:24"
+    },
+    {
+      "keyword": "marlyne barrett",
+      "score": 1500000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-10 03:51:27"
     },
     {
       "keyword": "government shutdown",
@@ -119,13 +133,6 @@
       "traffic_numeric": 500000,
       "category": "其他",
       "timestamp": "2026-12-12 10:10:41"
-    },
-    {
-      "keyword": "jonbenet ramsey",
-      "score": 1250000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-13 22:29:35"
     },
     {
       "keyword": "netanyahu",
@@ -142,25 +149,11 @@
       "timestamp": "2026-12-10 23:45:54"
     },
     {
-      "keyword": "milwaukee mosque shooting",
-      "score": 1200000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-13 22:29:35"
-    },
-    {
-      "keyword": "anthony joshua",
-      "score": 1100000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-13 05:03:58"
-    },
-    {
-      "keyword": "pride and prejudice 2026",
+      "keyword": "cheers actor tim cunningham passes",
       "score": 1100000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-09 12:11:55"
+      "timestamp": "2026-12-14 15:08:24"
     },
     {
       "keyword": "frank miller",
@@ -170,11 +163,18 @@
       "timestamp": "2026-12-12 10:10:41"
     },
     {
-      "keyword": "diego lopes",
-      "score": 1000000,
+      "keyword": "anthony joshua",
+      "score": 1100000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-13 22:29:35"
+      "timestamp": "2026-12-13 05:03:58"
+    },
+    {
+      "keyword": "buffalo bills vs green bay packers",
+      "score": 1000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-14 15:08:24"
     },
     {
       "keyword": "fury vs joshua",
@@ -184,39 +184,39 @@
       "timestamp": "2026-12-12 10:10:41"
     },
     {
-      "keyword": "tornado watch",
+      "keyword": "celtics vs hawks",
       "score": 1000000,
       "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-07 09:12:47"
+      "category": "体育",
+      "timestamp": "2026-12-09 12:11:55"
     },
     {
-      "keyword": "eagles vs cardinals",
+      "keyword": "arsenal vs real madrid",
+      "score": 1000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-10 03:51:27"
+    },
+    {
+      "keyword": "colts vs eagles",
       "score": 1000000,
       "traffic_numeric": 500000,
       "category": "体育",
-      "timestamp": "2026-12-08 02:46:59"
+      "timestamp": "2026-12-14 15:08:24"
     },
     {
-      "keyword": "southern california floods",
+      "keyword": "broncos vs jets",
       "score": 1000000,
       "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-08 02:46:59"
-    },
-    {
-      "keyword": "ufc",
-      "score": 1000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-13 05:03:58"
+      "category": "体育",
+      "timestamp": "2026-12-14 15:08:24"
     }
   ],
   "category_stats": {
-    "其他": 71,
-    "体育": 44,
+    "其他": 72,
+    "体育": 39,
     "娱乐/生活": 9,
-    "科技/AI": 8,
+    "科技/AI": 5,
     "金融/商业": 2
   },
   "insights": [

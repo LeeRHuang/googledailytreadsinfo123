@@ -1,12 +1,26 @@
 {
-  "last_updated": "2026-12-16 08:54:30",
+  "last_updated": "2026-12-16 21:37:09",
   "trends": [
     {
       "keyword": "punch the monkey",
-      "score": 6200000,
+      "score": 7200000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-16 08:54:30"
+      "timestamp": "2026-12-16 21:37:09"
+    },
+    {
+      "keyword": "jonbenet ramsey",
+      "score": 4750000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-16 21:37:09"
+    },
+    {
+      "keyword": "lee majors",
+      "score": 4000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-16 21:37:09"
     },
     {
       "keyword": "chivas vs cruz azul",
@@ -14,13 +28,6 @@
       "traffic_numeric": 1000000,
       "category": "体育",
       "timestamp": "2026-12-13 22:29:35"
-    },
-    {
-      "keyword": "jonbenet ramsey",
-      "score": 3750000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-16 08:54:30"
     },
     {
       "keyword": "bills vs packers",
@@ -37,13 +44,6 @@
       "timestamp": "2026-12-12 10:10:41"
     },
     {
-      "keyword": "lee majors",
-      "score": 3000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-16 08:54:30"
-    },
-    {
       "keyword": "milwaukee mosque shooting",
       "score": 2700000,
       "traffic_numeric": 500000,
@@ -58,6 +58,13 @@
       "timestamp": "2026-12-14 15:08:24"
     },
     {
+      "keyword": "avengers doomsday",
+      "score": 2200000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-16 21:37:09"
+    },
+    {
       "keyword": "diego lopes",
       "score": 2200000,
       "traffic_numeric": 1000000,
@@ -66,7 +73,7 @@
     },
     {
       "keyword": "nicky hilton",
-      "score": 2150000,
+      "score": 2100000,
       "traffic_numeric": 500000,
       "category": "其他",
       "timestamp": "2026-12-14 15:08:24"
@@ -77,13 +84,6 @@
       "traffic_numeric": 1000000,
       "category": "体育",
       "timestamp": "2026-12-16 08:54:30"
-    },
-    {
-      "keyword": "jacky liang",
-      "score": 2000000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-11 15:59:30"
     },
     {
       "keyword": "bears vs dolphins",
@@ -107,6 +107,20 @@
       "timestamp": "2026-12-15 14:36:51"
     },
     {
+      "keyword": "justin timberlake documentary",
+      "score": 1600000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-16 21:37:09"
+    },
+    {
+      "keyword": "bucky irving",
+      "score": 1500000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-16 21:37:09"
+    },
+    {
       "keyword": "chiefs vs bengals",
       "score": 1500000,
       "traffic_numeric": 1000000,
@@ -114,11 +128,11 @@
       "timestamp": "2026-12-14 15:08:24"
     },
     {
-      "keyword": "avengers doomsday",
-      "score": 1200000,
-      "traffic_numeric": 1000000,
+      "keyword": "jacky liang",
+      "score": 1500000,
+      "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-16 08:54:30"
+      "timestamp": "2026-12-11 15:59:30"
     },
     {
       "keyword": "netanyahu",
@@ -128,20 +142,6 @@
       "timestamp": "2026-12-12 10:10:41"
     },
     {
-      "keyword": "government shutdown",
-      "score": 1200000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-12 10:10:41"
-    },
-    {
-      "keyword": "alan jackson",
-      "score": 1200000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-10 23:45:54"
-    },
-    {
       "keyword": "anthony joshua",
       "score": 1100000,
       "traffic_numeric": 1000000,
@@ -149,32 +149,39 @@
       "timestamp": "2026-12-13 05:03:58"
     },
     {
-      "keyword": "justin timberlake documentary",
+      "keyword": "government shutdown",
       "score": 1100000,
       "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-16 08:54:30"
-    },
-    {
-      "keyword": "frank miller",
-      "score": 1000000,
-      "traffic_numeric": 200000,
       "category": "其他",
       "timestamp": "2026-12-12 10:10:41"
     },
     {
-      "keyword": "army navy game",
+      "keyword": "arsenal vs real madrid",
       "score": 1000000,
       "traffic_numeric": 1000000,
-      "category": "娱乐/生活",
-      "timestamp": "2026-12-13 05:03:58"
+      "category": "体育",
+      "timestamp": "2026-12-10 03:51:27"
     },
     {
-      "keyword": "lil wayne",
+      "keyword": "alan jackson",
       "score": 1000000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-10 03:51:27"
+      "timestamp": "2026-12-10 23:45:54"
+    },
+    {
+      "keyword": "ufc",
+      "score": 1000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-13 05:03:58"
+    },
+    {
+      "keyword": "broncos vs jets",
+      "score": 1000000,
+      "traffic_numeric": 500000,
+      "category": "体育",
+      "timestamp": "2026-12-14 15:08:24"
     },
     {
       "keyword": "fury vs joshua",
@@ -184,25 +191,18 @@
       "timestamp": "2026-12-12 10:10:41"
     },
     {
-      "keyword": "cowboys vs seahawks",
+      "keyword": "buffalo bills vs green bay packers",
       "score": 1000000,
       "traffic_numeric": 1000000,
       "category": "体育",
-      "timestamp": "2026-12-09 12:11:55"
-    },
-    {
-      "keyword": "colts vs eagles",
-      "score": 1000000,
-      "traffic_numeric": 500000,
-      "category": "体育",
       "timestamp": "2026-12-14 15:08:24"
     },
     {
-      "keyword": "broncos vs jets",
+      "keyword": "army navy game",
       "score": 1000000,
-      "traffic_numeric": 500000,
-      "category": "体育",
-      "timestamp": "2026-12-14 15:08:24"
+      "traffic_numeric": 1000000,
+      "category": "娱乐/生活",
+      "timestamp": "2026-12-13 05:03:58"
     },
     {
       "keyword": "guadalajara - cruz azul",
@@ -214,10 +214,10 @@
   ],
   "category_stats": {
     "其他": 78,
-    "体育": 40,
-    "娱乐/生活": 10,
-    "科技/AI": 5,
-    "金融/商业": 3
+    "体育": 39,
+    "娱乐/生活": 9,
+    "科技/AI": 4,
+    "金融/商业": 2
   },
   "insights": [
     {

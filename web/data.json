@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18 06:03:13",
+  "last_updated": "2026-12-18 13:26:26",
   "trends": [
     {
       "keyword": "punch the monkey",
@@ -10,17 +10,24 @@
     },
     {
       "keyword": "lee majors",
-      "score": 8000000,
+      "score": 9000000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-18 06:03:13"
+      "timestamp": "2026-12-18 13:26:26"
     },
     {
       "keyword": "doomsday",
-      "score": 6000000,
+      "score": 8000000,
       "traffic_numeric": 2000000,
       "category": "其他",
-      "timestamp": "2026-12-18 06:03:13"
+      "timestamp": "2026-12-18 13:26:26"
+    },
+    {
+      "keyword": "bucky irving",
+      "score": 6500000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-18 13:26:26"
     },
     {
       "keyword": "jonbenet ramsey",
@@ -28,13 +35,6 @@
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-17 06:52:19"
-    },
-    {
-      "keyword": "bucky irving",
-      "score": 5500000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-18 06:03:13"
     },
     {
       "keyword": "avengers doomsday",
@@ -58,18 +58,18 @@
       "timestamp": "2026-12-17 06:52:19"
     },
     {
-      "keyword": "bills vs packers",
-      "score": 3000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-15 14:36:51"
-    },
-    {
       "keyword": "vikings vs patriots",
       "score": 3000000,
       "traffic_numeric": 2000000,
       "category": "体育",
       "timestamp": "2026-12-12 10:10:41"
+    },
+    {
+      "keyword": "bills vs packers",
+      "score": 3000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-15 14:36:51"
     },
     {
       "keyword": "don mclean",
@@ -93,6 +93,13 @@
       "timestamp": "2026-12-16 08:54:30"
     },
     {
+      "keyword": "bears vs dolphins",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-14 15:08:24"
+    },
+    {
       "keyword": "steelers vs jaguars",
       "score": 2000000,
       "traffic_numeric": 1000000,
@@ -100,11 +107,11 @@
       "timestamp": "2026-12-16 08:54:30"
     },
     {
-      "keyword": "bears vs dolphins",
+      "keyword": "49ers vs chargers",
       "score": 2000000,
       "traffic_numeric": 1000000,
       "category": "体育",
-      "timestamp": "2026-12-14 15:08:24"
+      "timestamp": "2026-12-18 13:26:26"
     },
     {
       "keyword": "nicky hilton",
@@ -128,6 +135,20 @@
       "timestamp": "2026-12-14 15:08:24"
     },
     {
+      "keyword": "lakers vs timberwolves",
+      "score": 1500000,
+      "traffic_numeric": 500000,
+      "category": "体育",
+      "timestamp": "2026-12-18 13:26:26"
+    },
+    {
+      "keyword": "epstein files",
+      "score": 1500000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-18 13:26:26"
+    },
+    {
       "keyword": "game awards 2026",
       "score": 1500000,
       "traffic_numeric": 1000000,
@@ -135,18 +156,18 @@
       "timestamp": "2026-12-12 10:10:41"
     },
     {
-      "keyword": "lakers vs timberwolves",
-      "score": 1300000,
-      "traffic_numeric": 500000,
-      "category": "体育",
-      "timestamp": "2026-12-18 06:03:13"
-    },
-    {
       "keyword": "olivia kim quinn",
-      "score": 1100000,
+      "score": 1300000,
       "traffic_numeric": 200000,
       "category": "其他",
-      "timestamp": "2026-12-18 06:03:13"
+      "timestamp": "2026-12-18 13:26:26"
+    },
+    {
+      "keyword": "eamonn holmes",
+      "score": 1150000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-18 13:26:26"
     },
     {
       "keyword": "anthony joshua",
@@ -156,32 +177,11 @@
       "timestamp": "2026-12-13 05:03:58"
     },
     {
-      "keyword": "army navy game",
-      "score": 1000000,
-      "traffic_numeric": 1000000,
-      "category": "娱乐/生活",
-      "timestamp": "2026-12-13 05:03:58"
-    },
-    {
-      "keyword": "49ers vs chargers",
-      "score": 1000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-18 06:03:13"
-    },
-    {
-      "keyword": "colts vs eagles",
-      "score": 1000000,
-      "traffic_numeric": 500000,
-      "category": "体育",
-      "timestamp": "2026-12-14 15:08:24"
-    },
-    {
-      "keyword": "epstein files",
-      "score": 1000000,
-      "traffic_numeric": 500000,
+      "keyword": "alex pretti",
+      "score": 1100000,
+      "traffic_numeric": 200000,
       "category": "其他",
-      "timestamp": "2026-12-18 06:03:13"
+      "timestamp": "2026-12-18 13:26:26"
     },
     {
       "keyword": "buffalo bills vs green bay packers",
@@ -191,33 +191,33 @@
       "timestamp": "2026-12-14 15:08:24"
     },
     {
-      "keyword": "ufc",
+      "keyword": "guadalajara - cruz azul",
       "score": 1000000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-13 05:03:58"
+      "timestamp": "2026-12-14 15:08:24"
     },
     {
-      "keyword": "netanyahu",
+      "keyword": "broncos vs jets",
       "score": 1000000,
       "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-12 10:10:41"
+      "category": "体育",
+      "timestamp": "2026-12-14 15:08:24"
     },
     {
-      "keyword": "fury vs joshua",
+      "keyword": "army navy game",
       "score": 1000000,
       "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-12 10:10:41"
+      "category": "娱乐/生活",
+      "timestamp": "2026-12-13 05:03:58"
     }
   ],
   "category_stats": {
-    "其他": 81,
-    "体育": 46,
+    "其他": 84,
+    "体育": 47,
     "娱乐/生活": 8,
     "科技/AI": 5,
-    "金融/商业": 1
+    "金融/商业": 2
   },
   "insights": [
     {

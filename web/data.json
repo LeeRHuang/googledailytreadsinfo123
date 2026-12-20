@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-20 12:57:20",
+  "last_updated": "2026-12-20 22:04:19",
   "trends": [
     {
       "keyword": "doomsday",
-      "score": 29000000,
+      "score": 34000000,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-20 05:52:40"
+      "timestamp": "2026-12-20 22:04:19"
     },
     {
       "keyword": "lee majors",
@@ -16,25 +16,25 @@
       "timestamp": "2026-12-20 05:52:40"
     },
     {
-      "keyword": "bucky irving",
-      "score": 13500000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-20 12:57:20"
-    },
-    {
       "keyword": "49ers vs chargers",
-      "score": 13000000,
+      "score": 15000000,
       "traffic_numeric": 2000000,
       "category": "体育",
-      "timestamp": "2026-12-20 05:52:40"
+      "timestamp": "2026-12-20 22:04:19"
+    },
+    {
+      "keyword": "bucky irving",
+      "score": 14500000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-20 22:04:19"
     },
     {
       "keyword": "doomsday reviews",
-      "score": 9000000,
+      "score": 11000000,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-20 12:57:20"
+      "timestamp": "2026-12-20 22:04:19"
     },
     {
       "keyword": "punch the monkey",
@@ -58,6 +58,13 @@
       "timestamp": "2026-12-19 21:54:46"
     },
     {
+      "keyword": "bears vs bills",
+      "score": 6000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-20 22:04:19"
+    },
+    {
       "keyword": "epstein files",
       "score": 5600000,
       "traffic_numeric": 1000000,
@@ -79,11 +86,11 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "bears vs bills",
+      "keyword": "miami vs texas tech",
       "score": 4000000,
       "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-20 12:57:20"
+      "category": "科技/AI",
+      "timestamp": "2026-12-20 22:04:19"
     },
     {
       "keyword": "lakers vs timberwolves",
@@ -91,6 +98,20 @@
       "traffic_numeric": 500000,
       "category": "体育",
       "timestamp": "2026-12-19 21:54:46"
+    },
+    {
+      "keyword": "avengers secret wars",
+      "score": 3700000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-20 22:04:19"
+    },
+    {
+      "keyword": "seahawks vs eagles",
+      "score": 3200000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-20 22:04:19"
     },
     {
       "keyword": "bills vs packers",
@@ -105,13 +126,6 @@
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-20 12:57:20"
-    },
-    {
-      "keyword": "avengers secret wars",
-      "score": 2700000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-19 17:32:16"
     },
     {
       "keyword": "milwaukee mosque shooting",
@@ -149,20 +163,6 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "seahawks vs eagles",
-      "score": 2200000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-20 12:57:20"
-    },
-    {
-      "keyword": "miami vs texas tech",
-      "score": 2000000,
-      "traffic_numeric": 2000000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-20 12:57:20"
-    },
-    {
       "keyword": "bears vs dolphins",
       "score": 2000000,
       "traffic_numeric": 1000000,
@@ -184,6 +184,13 @@
       "timestamp": "2026-12-19 17:32:16"
     },
     {
+      "keyword": "who dies in doomsday",
+      "score": 1650000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-20 22:04:19"
+    },
+    {
       "keyword": "chiefs vs bengals",
       "score": 1500000,
       "traffic_numeric": 1000000,
@@ -198,13 +205,6 @@
       "timestamp": "2026-12-15 14:36:51"
     },
     {
-      "keyword": "who dies in doomsday",
-      "score": 1450000,
-      "traffic_numeric": 200000,
-      "category": "其他",
-      "timestamp": "2026-12-20 12:57:20"
-    },
-    {
       "keyword": "luigi mangione",
       "score": 1300000,
       "traffic_numeric": 200000,
@@ -213,9 +213,9 @@
     }
   ],
   "category_stats": {
-    "其他": 84,
-    "体育": 51,
-    "科技/AI": 8,
+    "其他": 85,
+    "体育": 61,
+    "科技/AI": 10,
     "娱乐/生活": 6,
     "金融/商业": 3
   },

@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-20 22:04:19",
+  "last_updated": "2026-12-21 06:30:07",
   "trends": [
     {
       "keyword": "doomsday",
-      "score": 34000000,
+      "score": 39000000,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-20 22:04:19"
+      "timestamp": "2026-12-21 06:30:07"
     },
     {
-      "keyword": "lee majors",
-      "score": 15000000,
+      "keyword": "bucky irving",
+      "score": 15500000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-20 05:52:40"
+      "timestamp": "2026-12-21 06:30:07"
     },
     {
       "keyword": "49ers vs chargers",
@@ -23,25 +23,32 @@
       "timestamp": "2026-12-20 22:04:19"
     },
     {
-      "keyword": "bucky irving",
+      "keyword": "lee majors",
       "score": 14500000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-20 22:04:19"
+      "timestamp": "2026-12-20 05:52:40"
     },
     {
       "keyword": "doomsday reviews",
-      "score": 11000000,
+      "score": 12000000,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-20 22:04:19"
+      "timestamp": "2026-12-21 06:30:07"
     },
     {
       "keyword": "punch the monkey",
-      "score": 9000000,
+      "score": 8000000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-18 06:03:13"
+    },
+    {
+      "keyword": "bears vs bills",
+      "score": 8000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-21 06:30:07"
     },
     {
       "keyword": "indiana vs byu",
@@ -58,13 +65,6 @@
       "timestamp": "2026-12-19 21:54:46"
     },
     {
-      "keyword": "bears vs bills",
-      "score": 6000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-20 22:04:19"
-    },
-    {
       "keyword": "epstein files",
       "score": 5600000,
       "traffic_numeric": 1000000,
@@ -72,8 +72,15 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
+      "keyword": "avengers secret wars",
+      "score": 4700000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-21 06:30:07"
+    },
+    {
       "keyword": "jonbenet ramsey",
-      "score": 5000000,
+      "score": 4500000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-17 06:52:19"
@@ -100,25 +107,11 @@
       "timestamp": "2026-12-19 21:54:46"
     },
     {
-      "keyword": "avengers secret wars",
-      "score": 3700000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-20 22:04:19"
-    },
-    {
       "keyword": "seahawks vs eagles",
       "score": 3200000,
       "traffic_numeric": 1000000,
       "category": "体育",
       "timestamp": "2026-12-20 22:04:19"
-    },
-    {
-      "keyword": "bills vs packers",
-      "score": 3000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-15 14:36:51"
     },
     {
       "keyword": "doomsday post credit scene",
@@ -128,18 +121,11 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "milwaukee mosque shooting",
-      "score": 2500000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-17 06:52:19"
-    },
-    {
-      "keyword": "justin timberlake documentary",
-      "score": 2300000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-17 22:38:47"
+      "keyword": "bills vs packers",
+      "score": 3000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-15 14:36:51"
     },
     {
       "keyword": "olivia kim quinn",
@@ -149,11 +135,11 @@
       "timestamp": "2026-12-19 21:54:46"
     },
     {
-      "keyword": "diego lopes",
-      "score": 2200000,
-      "traffic_numeric": 1000000,
+      "keyword": "justin timberlake documentary",
+      "score": 2300000,
+      "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-16 08:54:30"
+      "timestamp": "2026-12-17 22:38:47"
     },
     {
       "keyword": "boise state vs texas",
@@ -163,18 +149,25 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "bears vs dolphins",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-14 15:08:24"
-    },
-    {
       "keyword": "steelers vs jaguars",
       "score": 2000000,
       "traffic_numeric": 1000000,
       "category": "体育",
       "timestamp": "2026-12-16 08:54:30"
+    },
+    {
+      "keyword": "milwaukee mosque shooting",
+      "score": 2000000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-17 06:52:19"
+    },
+    {
+      "keyword": "who dies in doomsday",
+      "score": 1850000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-21 06:30:07"
     },
     {
       "keyword": "cincinnati vs alabama",
@@ -184,38 +177,45 @@
       "timestamp": "2026-12-19 17:32:16"
     },
     {
-      "keyword": "who dies in doomsday",
-      "score": 1650000,
-      "traffic_numeric": 200000,
-      "category": "其他",
-      "timestamp": "2026-12-20 22:04:19"
-    },
-    {
-      "keyword": "chiefs vs bengals",
-      "score": 1500000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-14 15:08:24"
-    },
-    {
-      "keyword": "cheers actor tim cunningham passes",
-      "score": 1500000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-15 14:36:51"
-    },
-    {
       "keyword": "luigi mangione",
       "score": 1300000,
       "traffic_numeric": 200000,
       "category": "其他",
       "timestamp": "2026-12-20 12:57:20"
+    },
+    {
+      "keyword": "diego lopes",
+      "score": 1200000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-16 08:54:30"
+    },
+    {
+      "keyword": "anthropic cofounder 2027 predictions",
+      "score": 1200000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-20 12:57:20"
+    },
+    {
+      "keyword": "cowboys vs rams",
+      "score": 1200000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-21 06:30:07"
+    },
+    {
+      "keyword": "eamonn holmes",
+      "score": 1150000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-18 13:26:26"
     }
   ],
   "category_stats": {
-    "其他": 85,
-    "体育": 61,
-    "科技/AI": 10,
+    "其他": 89,
+    "体育": 57,
+    "科技/AI": 9,
     "娱乐/生活": 6,
     "金融/商业": 3
   },

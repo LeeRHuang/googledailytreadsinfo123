@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 16:20:43",
+  "last_updated": "2026-12-22 01:01:32",
   "trends": [
     {
       "keyword": "doomsday",
@@ -10,17 +10,17 @@
     },
     {
       "keyword": "doomsday reviews",
-      "score": 17000000,
+      "score": 19000000,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-21 16:20:43"
+      "timestamp": "2026-12-22 01:01:32"
     },
     {
       "keyword": "bucky irving",
-      "score": 16500000,
+      "score": 17500000,
       "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-21 16:20:43"
+      "timestamp": "2026-12-22 01:01:32"
     },
     {
       "keyword": "49ers vs chargers",
@@ -72,6 +72,13 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
+      "keyword": "doomsday post credit scene",
+      "score": 5000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-22 01:01:32"
+    },
+    {
       "keyword": "avengers secret wars",
       "score": 4700000,
       "traffic_numeric": 1000000,
@@ -100,18 +107,18 @@
       "timestamp": "2026-12-20 22:04:19"
     },
     {
-      "keyword": "doomsday post credit scene",
-      "score": 4000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-21 16:20:43"
-    },
-    {
       "keyword": "lakers vs timberwolves",
       "score": 3700000,
       "traffic_numeric": 500000,
       "category": "体育",
       "timestamp": "2026-12-19 21:54:46"
+    },
+    {
+      "keyword": "cowboys vs rams",
+      "score": 3200000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-22 01:01:32"
     },
     {
       "keyword": "seahawks vs eagles",
@@ -121,6 +128,13 @@
       "timestamp": "2026-12-20 22:04:19"
     },
     {
+      "keyword": "lions vs vikings",
+      "score": 3000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-22 01:01:32"
+    },
+    {
       "keyword": "olivia kim quinn",
       "score": 2300000,
       "traffic_numeric": 200000,
@@ -128,11 +142,11 @@
       "timestamp": "2026-12-19 21:54:46"
     },
     {
-      "keyword": "cowboys vs rams",
-      "score": 2200000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-21 16:20:43"
+      "keyword": "who dies in doomsday",
+      "score": 2250000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-22 01:01:32"
     },
     {
       "keyword": "boise state vs texas",
@@ -149,20 +163,6 @@
       "timestamp": "2026-12-17 22:38:47"
     },
     {
-      "keyword": "who dies in doomsday",
-      "score": 2050000,
-      "traffic_numeric": 200000,
-      "category": "其他",
-      "timestamp": "2026-12-21 16:20:43"
-    },
-    {
-      "keyword": "bills vs packers",
-      "score": 2000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-15 14:36:51"
-    },
-    {
       "keyword": "steelers vs jaguars",
       "score": 2000000,
       "traffic_numeric": 1000000,
@@ -170,11 +170,11 @@
       "timestamp": "2026-12-16 08:54:30"
     },
     {
-      "keyword": "lions vs vikings",
+      "keyword": "bills vs packers",
       "score": 2000000,
-      "traffic_numeric": 1000000,
+      "traffic_numeric": 2000000,
       "category": "体育",
-      "timestamp": "2026-12-21 16:20:43"
+      "timestamp": "2026-12-15 14:36:51"
     },
     {
       "keyword": "cincinnati vs alabama",
@@ -213,8 +213,8 @@
     }
   ],
   "category_stats": {
-    "其他": 88,
-    "体育": 49,
+    "其他": 93,
+    "体育": 52,
     "科技/AI": 9,
     "娱乐/生活": 6,
     "金融/商业": 3

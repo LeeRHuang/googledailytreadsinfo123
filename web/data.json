@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 01:01:32",
+  "last_updated": "2026-12-22 14:51:50",
   "trends": [
     {
       "keyword": "doomsday",
@@ -31,7 +31,7 @@
     },
     {
       "keyword": "lee majors",
-      "score": 14000000,
+      "score": 13000000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-20 05:52:40"
@@ -51,18 +51,25 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "punch the monkey",
-      "score": 7000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-18 06:03:13"
-    },
-    {
       "keyword": "avengers doomsday",
-      "score": 6200000,
+      "score": 6000000,
       "traffic_numeric": 2000000,
       "category": "其他",
       "timestamp": "2026-12-19 21:54:46"
+    },
+    {
+      "keyword": "doomsday post credit scene",
+      "score": 6000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-22 14:51:50"
+    },
+    {
+      "keyword": "punch the monkey",
+      "score": 6000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-18 06:03:13"
     },
     {
       "keyword": "epstein files",
@@ -70,13 +77,6 @@
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-20 12:57:20"
-    },
-    {
-      "keyword": "doomsday post credit scene",
-      "score": 5000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-22 01:01:32"
     },
     {
       "keyword": "avengers secret wars",
@@ -93,11 +93,11 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "jonbenet ramsey",
+      "keyword": "lions vs vikings",
       "score": 4000000,
       "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-17 06:52:19"
+      "category": "体育",
+      "timestamp": "2026-12-22 14:51:50"
     },
     {
       "keyword": "miami vs texas tech",
@@ -128,11 +128,18 @@
       "timestamp": "2026-12-20 22:04:19"
     },
     {
-      "keyword": "lions vs vikings",
+      "keyword": "jonbenet ramsey",
       "score": 3000000,
       "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-22 01:01:32"
+      "category": "其他",
+      "timestamp": "2026-12-17 06:52:19"
+    },
+    {
+      "keyword": "who dies in doomsday",
+      "score": 2450000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-22 14:51:50"
     },
     {
       "keyword": "olivia kim quinn",
@@ -142,13 +149,6 @@
       "timestamp": "2026-12-19 21:54:46"
     },
     {
-      "keyword": "who dies in doomsday",
-      "score": 2250000,
-      "traffic_numeric": 200000,
-      "category": "其他",
-      "timestamp": "2026-12-22 01:01:32"
-    },
-    {
       "keyword": "boise state vs texas",
       "score": 2200000,
       "traffic_numeric": 1000000,
@@ -156,25 +156,18 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "justin timberlake documentary",
+      "keyword": "patriots vs chiefs",
       "score": 2100000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-22 14:51:50"
+    },
+    {
+      "keyword": "justin timberlake documentary",
+      "score": 1900000,
       "traffic_numeric": 500000,
       "category": "其他",
       "timestamp": "2026-12-17 22:38:47"
-    },
-    {
-      "keyword": "steelers vs jaguars",
-      "score": 2000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-16 08:54:30"
-    },
-    {
-      "keyword": "bills vs packers",
-      "score": 2000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-15 14:36:51"
     },
     {
       "keyword": "cincinnati vs alabama",
@@ -198,11 +191,11 @@
       "timestamp": "2026-12-21 16:20:43"
     },
     {
-      "keyword": "milwaukee mosque shooting",
-      "score": 1500000,
+      "keyword": "frankie valli",
+      "score": 1300000,
       "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-17 06:52:19"
+      "timestamp": "2026-12-22 14:51:50"
     },
     {
       "keyword": "luigi mangione",
@@ -210,14 +203,21 @@
       "traffic_numeric": 200000,
       "category": "其他",
       "timestamp": "2026-12-20 12:57:20"
+    },
+    {
+      "keyword": "nick cannon",
+      "score": 1250000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-22 14:51:50"
     }
   ],
   "category_stats": {
-    "其他": 93,
-    "体育": 52,
+    "其他": 88,
+    "体育": 51,
     "科技/AI": 9,
-    "娱乐/生活": 6,
-    "金融/商业": 3
+    "金融/商业": 3,
+    "娱乐/生活": 3
   },
   "insights": []
 }

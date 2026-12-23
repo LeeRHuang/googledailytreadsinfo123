@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 23:41:47",
+  "last_updated": "2026-12-23 06:42:08",
   "trends": [
     {
       "keyword": "doomsday",
@@ -58,18 +58,18 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "avengers doomsday",
-      "score": 6000000,
-      "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-12-19 21:54:46"
-    },
-    {
       "keyword": "punch the monkey",
       "score": 6000000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-18 06:03:13"
+    },
+    {
+      "keyword": "avengers doomsday",
+      "score": 6000000,
+      "traffic_numeric": 2000000,
+      "category": "其他",
+      "timestamp": "2026-12-19 21:54:46"
     },
     {
       "keyword": "epstein files",
@@ -93,11 +93,11 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "lions vs vikings",
-      "score": 4000000,
-      "traffic_numeric": 1000000,
+      "keyword": "patriots vs chiefs",
+      "score": 4100000,
+      "traffic_numeric": 2000000,
       "category": "体育",
-      "timestamp": "2026-12-22 14:51:50"
+      "timestamp": "2026-12-23 06:42:08"
     },
     {
       "keyword": "miami vs texas tech",
@@ -107,18 +107,18 @@
       "timestamp": "2026-12-20 22:04:19"
     },
     {
+      "keyword": "lions vs vikings",
+      "score": 4000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-22 14:51:50"
+    },
+    {
       "keyword": "lakers vs timberwolves",
       "score": 3700000,
       "traffic_numeric": 500000,
       "category": "体育",
       "timestamp": "2026-12-19 21:54:46"
-    },
-    {
-      "keyword": "cowboys vs rams",
-      "score": 3200000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-22 01:01:32"
     },
     {
       "keyword": "seahawks vs eagles",
@@ -128,11 +128,11 @@
       "timestamp": "2026-12-20 22:04:19"
     },
     {
-      "keyword": "patriots vs chiefs",
-      "score": 3100000,
-      "traffic_numeric": 2000000,
+      "keyword": "cowboys vs rams",
+      "score": 3200000,
+      "traffic_numeric": 1000000,
       "category": "体育",
-      "timestamp": "2026-12-22 23:41:47"
+      "timestamp": "2026-12-22 01:01:32"
     },
     {
       "keyword": "jonbenet ramsey",
@@ -156,6 +156,27 @@
       "timestamp": "2026-12-19 21:54:46"
     },
     {
+      "keyword": "frankie valli",
+      "score": 2300000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-23 06:42:08"
+    },
+    {
+      "keyword": "nick cannon",
+      "score": 2250000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-23 06:42:08"
+    },
+    {
+      "keyword": "trump accounts",
+      "score": 2200000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-23 06:42:08"
+    },
+    {
       "keyword": "boise state vs texas",
       "score": 2200000,
       "traffic_numeric": 1000000,
@@ -163,25 +184,18 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
+      "keyword": "clint eastwood",
+      "score": 2000000,
+      "traffic_numeric": 2000000,
+      "category": "其他",
+      "timestamp": "2026-12-23 06:42:08"
+    },
+    {
       "keyword": "justin timberlake documentary",
       "score": 1900000,
       "traffic_numeric": 500000,
       "category": "其他",
       "timestamp": "2026-12-17 22:38:47"
-    },
-    {
-      "keyword": "frankie valli",
-      "score": 1800000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-22 23:41:47"
-    },
-    {
-      "keyword": "nick cannon",
-      "score": 1750000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-22 23:41:47"
     },
     {
       "keyword": "winter solstice 2026",
@@ -196,34 +210,14 @@
       "traffic_numeric": 500000,
       "category": "体育",
       "timestamp": "2026-12-19 17:32:16"
-    },
-    {
-      "keyword": "ravens vs steelers",
-      "score": 1500000,
-      "traffic_numeric": 500000,
-      "category": "体育",
-      "timestamp": "2026-12-21 16:20:43"
-    },
-    {
-      "keyword": "browns vs giants",
-      "score": 1500000,
-      "traffic_numeric": 500000,
-      "category": "体育",
-      "timestamp": "2026-12-21 16:20:43"
     }
   ],
   "category_stats": {
-    "其他": 92,
-    "体育": 51,
+    "其他": 98,
+    "体育": 54,
     "科技/AI": 9,
     "娱乐/生活": 4,
     "金融/商业": 3
   },
-  "insights": [
-    {
-      "title": "季节性效率/计划应用",
-      "context": "新年计划相关关键词搜索量激增。",
-      "suggestion": "开发带有社交对赌性质的‘新年目标达成’应用，通过押金模式强制用户坚持习惯。"
-    }
-  ]
+  "insights": []
 }

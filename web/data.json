@@ -1,12 +1,19 @@
 {
-  "last_updated": "2026-12-24 06:55:37",
+  "last_updated": "2026-12-24 14:33:53",
   "trends": [
     {
       "keyword": "doomsday",
-      "score": 39000000,
+      "score": 37000000,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-21 06:30:07"
+    },
+    {
+      "keyword": "clint eastwood",
+      "score": 22000000,
+      "traffic_numeric": 5000000,
+      "category": "其他",
+      "timestamp": "2026-12-24 14:33:53"
     },
     {
       "keyword": "doomsday reviews",
@@ -14,13 +21,6 @@
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-22 01:01:32"
-    },
-    {
-      "keyword": "clint eastwood",
-      "score": 17000000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-12-24 06:55:37"
     },
     {
       "keyword": "49ers vs chargers",
@@ -31,10 +31,17 @@
     },
     {
       "keyword": "bucky irving",
-      "score": 15000000,
+      "score": 14000000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-22 01:01:32"
+    },
+    {
+      "keyword": "christmas 2026",
+      "score": 12700000,
+      "traffic_numeric": 5000000,
+      "category": "其他",
+      "timestamp": "2026-12-24 14:33:53"
     },
     {
       "keyword": "bears vs bills",
@@ -45,17 +52,10 @@
     },
     {
       "keyword": "lee majors",
-      "score": 10000000,
+      "score": 9000000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-20 05:52:40"
-    },
-    {
-      "keyword": "christmas 2026",
-      "score": 7700000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-12-24 06:55:37"
     },
     {
       "keyword": "doomsday post credit scene",
@@ -72,6 +72,13 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
+      "keyword": "trump accounts",
+      "score": 6200000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-24 14:33:53"
+    },
+    {
       "keyword": "patriots vs chiefs",
       "score": 6100000,
       "traffic_numeric": 2000000,
@@ -84,13 +91,6 @@
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-20 12:57:20"
-    },
-    {
-      "keyword": "trump accounts",
-      "score": 5200000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-24 06:55:37"
     },
     {
       "keyword": "avengers secret wars",
@@ -107,6 +107,13 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
+      "keyword": "miami vs texas tech",
+      "score": 4000000,
+      "traffic_numeric": 2000000,
+      "category": "科技/AI",
+      "timestamp": "2026-12-20 22:04:19"
+    },
+    {
       "keyword": "lions vs vikings",
       "score": 4000000,
       "traffic_numeric": 1000000,
@@ -114,11 +121,11 @@
       "timestamp": "2026-12-22 14:51:50"
     },
     {
-      "keyword": "miami vs texas tech",
-      "score": 4000000,
-      "traffic_numeric": 2000000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-20 22:04:19"
+      "keyword": "nick cannon",
+      "score": 3950000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-24 14:33:53"
     },
     {
       "keyword": "frankie valli",
@@ -128,18 +135,11 @@
       "timestamp": "2026-12-24 06:55:37"
     },
     {
-      "keyword": "nick cannon",
-      "score": 3750000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-24 06:55:37"
-    },
-    {
-      "keyword": "lakers vs timberwolves",
-      "score": 3600000,
-      "traffic_numeric": 500000,
+      "keyword": "cowboys vs rams",
+      "score": 3200000,
+      "traffic_numeric": 1000000,
       "category": "体育",
-      "timestamp": "2026-12-19 21:54:46"
+      "timestamp": "2026-12-22 01:01:32"
     },
     {
       "keyword": "seahawks vs eagles",
@@ -149,18 +149,11 @@
       "timestamp": "2026-12-20 22:04:19"
     },
     {
-      "keyword": "cowboys vs rams",
-      "score": 3200000,
-      "traffic_numeric": 1000000,
+      "keyword": "lakers vs timberwolves",
+      "score": 3100000,
+      "traffic_numeric": 500000,
       "category": "体育",
-      "timestamp": "2026-12-22 01:01:32"
-    },
-    {
-      "keyword": "punch the monkey",
-      "score": 3000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-18 06:03:13"
+      "timestamp": "2026-12-19 21:54:46"
     },
     {
       "keyword": "who dies in doomsday",
@@ -191,11 +184,11 @@
       "timestamp": "2026-12-19 21:54:46"
     },
     {
-      "keyword": "olivia kim quinn",
-      "score": 1800000,
-      "traffic_numeric": 200000,
+      "keyword": "punch the monkey",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-19 21:54:46"
+      "timestamp": "2026-12-18 06:03:13"
     },
     {
       "keyword": "winter solstice 2026",
@@ -210,11 +203,18 @@
       "traffic_numeric": 500000,
       "category": "体育",
       "timestamp": "2026-12-19 17:32:16"
+    },
+    {
+      "keyword": "lance henriksen",
+      "score": 1650000,
+      "traffic_numeric": 200000,
+      "category": "其他",
+      "timestamp": "2026-12-24 14:33:53"
     }
   ],
   "category_stats": {
-    "其他": 90,
-    "体育": 51,
+    "其他": 89,
+    "体育": 48,
     "科技/AI": 9,
     "金融/商业": 4,
     "娱乐/生活": 4

@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-24 23:22:33",
+  "last_updated": "2026-12-25 07:13:59",
   "trends": [
     {
       "keyword": "doomsday",
-      "score": 35000000,
+      "score": 33000000,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-21 06:30:07"
     },
     {
       "keyword": "clint eastwood",
-      "score": 27000000,
+      "score": 32000000,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-24 23:22:33"
+      "timestamp": "2026-12-25 07:13:59"
     },
     {
       "keyword": "doomsday reviews",
@@ -24,21 +24,21 @@
     },
     {
       "keyword": "christmas 2026",
-      "score": 17700000,
+      "score": 17700001,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-24 23:22:33"
+      "timestamp": "2026-12-25 07:13:59"
     },
     {
       "keyword": "49ers vs chargers",
-      "score": 15000000,
+      "score": 14000000,
       "traffic_numeric": 2000000,
       "category": "体育",
       "timestamp": "2026-12-20 22:04:19"
     },
     {
       "keyword": "bucky irving",
-      "score": 13000000,
+      "score": 12000000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-22 01:01:32"
@@ -51,18 +51,18 @@
       "timestamp": "2026-12-21 16:20:43"
     },
     {
+      "keyword": "trump accounts",
+      "score": 7700000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-25 07:13:59"
+    },
+    {
       "keyword": "lee majors",
-      "score": 8000000,
+      "score": 7000000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-20 05:52:40"
-    },
-    {
-      "keyword": "trump accounts",
-      "score": 7200000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-24 23:22:33"
     },
     {
       "keyword": "indiana vs byu",
@@ -73,7 +73,7 @@
     },
     {
       "keyword": "doomsday post credit scene",
-      "score": 7000000,
+      "score": 6500000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-22 23:41:47"
@@ -86,11 +86,11 @@
       "timestamp": "2026-12-23 23:45:36"
     },
     {
-      "keyword": "epstein files",
-      "score": 5100000,
-      "traffic_numeric": 1000000,
+      "keyword": "nick cannon",
+      "score": 4950000,
+      "traffic_numeric": 500000,
       "category": "其他",
-      "timestamp": "2026-12-20 12:57:20"
+      "timestamp": "2026-12-25 07:13:59"
     },
     {
       "keyword": "avengers secret wars",
@@ -100,11 +100,18 @@
       "timestamp": "2026-12-21 06:30:07"
     },
     {
-      "keyword": "nick cannon",
-      "score": 4450000,
-      "traffic_numeric": 500000,
+      "keyword": "epstein files",
+      "score": 4600000,
+      "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-24 23:22:33"
+      "timestamp": "2026-12-20 12:57:20"
+    },
+    {
+      "keyword": "walmart christmas eve hours",
+      "score": 4500000,
+      "traffic_numeric": 2000000,
+      "category": "其他",
+      "timestamp": "2026-12-25 07:13:59"
     },
     {
       "keyword": "iowa vs tennessee",
@@ -114,13 +121,6 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "miami vs texas tech",
-      "score": 4000000,
-      "traffic_numeric": 2000000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-20 22:04:19"
-    },
-    {
       "keyword": "lions vs vikings",
       "score": 4000000,
       "traffic_numeric": 1000000,
@@ -128,11 +128,25 @@
       "timestamp": "2026-12-22 14:51:50"
     },
     {
+      "keyword": "miami vs texas tech",
+      "score": 4000000,
+      "traffic_numeric": 2000000,
+      "category": "科技/AI",
+      "timestamp": "2026-12-20 22:04:19"
+    },
+    {
       "keyword": "frankie valli",
       "score": 3800000,
       "traffic_numeric": 500000,
       "category": "其他",
       "timestamp": "2026-12-24 06:55:37"
+    },
+    {
+      "keyword": "santa tracker",
+      "score": 3200000,
+      "traffic_numeric": 2000000,
+      "category": "其他",
+      "timestamp": "2026-12-25 07:13:59"
     },
     {
       "keyword": "seahawks vs eagles",
@@ -149,13 +163,6 @@
       "timestamp": "2026-12-22 01:01:32"
     },
     {
-      "keyword": "lakers vs timberwolves",
-      "score": 2600000,
-      "traffic_numeric": 500000,
-      "category": "体育",
-      "timestamp": "2026-12-19 21:54:46"
-    },
-    {
       "keyword": "who dies in doomsday",
       "score": 2600000,
       "traffic_numeric": 200000,
@@ -163,18 +170,11 @@
       "timestamp": "2026-12-22 23:41:47"
     },
     {
-      "keyword": "walmart christmas eve hours",
-      "score": 2500000,
-      "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-12-24 23:22:33"
-    },
-    {
-      "keyword": "boise state vs texas",
-      "score": 2200000,
-      "traffic_numeric": 1000000,
+      "keyword": "lakers vs timberwolves",
+      "score": 2400000,
+      "traffic_numeric": 500000,
       "category": "体育",
-      "timestamp": "2026-12-20 12:57:20"
+      "timestamp": "2026-12-19 21:54:46"
     },
     {
       "keyword": "doomsday box office",
@@ -184,6 +184,13 @@
       "timestamp": "2026-12-24 06:55:37"
     },
     {
+      "keyword": "boise state vs texas",
+      "score": 2200000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-20 12:57:20"
+    },
+    {
       "keyword": "avengers doomsday",
       "score": 2000000,
       "traffic_numeric": 2000000,
@@ -191,32 +198,25 @@
       "timestamp": "2026-12-19 21:54:46"
     },
     {
+      "keyword": "nick cannon net worth",
+      "score": 1900000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-25 07:13:59"
+    },
+    {
       "keyword": "lance henriksen",
       "score": 1850000,
       "traffic_numeric": 200000,
       "category": "其他",
       "timestamp": "2026-12-24 23:22:33"
-    },
-    {
-      "keyword": "cincinnati vs alabama",
-      "score": 1700000,
-      "traffic_numeric": 500000,
-      "category": "体育",
-      "timestamp": "2026-12-19 17:32:16"
-    },
-    {
-      "keyword": "nick cannon net worth",
-      "score": 1700000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-24 23:22:33"
     }
   ],
   "category_stats": {
-    "其他": 89,
-    "体育": 49,
+    "其他": 90,
+    "体育": 50,
     "科技/AI": 8,
-    "娱乐/生活": 5,
+    "娱乐/生活": 6,
     "金融/商业": 4
   },
   "insights": [

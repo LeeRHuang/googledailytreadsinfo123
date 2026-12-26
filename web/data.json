@@ -1,40 +1,33 @@
 {
-  "last_updated": "2026-12-26 06:47:48",
+  "last_updated": "2026-12-26 13:53:24",
   "trends": [
     {
       "keyword": "clint eastwood",
-      "score": 42000000,
+      "score": 47000000,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-26 06:47:48"
+      "timestamp": "2026-12-26 13:53:24"
     },
     {
       "keyword": "christmas 2026",
-      "score": 22700002,
+      "score": 22700003,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-26 06:47:48"
+      "timestamp": "2026-12-26 13:53:24"
     },
     {
       "keyword": "doomsday",
-      "score": 21000000,
+      "score": 19000000,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-21 06:30:07"
     },
     {
       "keyword": "doomsday reviews",
-      "score": 19000000,
+      "score": 17000000,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-22 01:01:32"
-    },
-    {
-      "keyword": "49ers vs chargers",
-      "score": 10000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-20 22:04:19"
     },
     {
       "keyword": "bears vs bills",
@@ -44,18 +37,25 @@
       "timestamp": "2026-12-21 16:20:43"
     },
     {
+      "keyword": "trump accounts",
+      "score": 9700000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-26 13:53:24"
+    },
+    {
       "keyword": "bucky irving",
-      "score": 9000000,
+      "score": 8000000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-22 01:01:32"
     },
     {
-      "keyword": "trump accounts",
-      "score": 8700000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-25 19:09:06"
+      "keyword": "49ers vs chargers",
+      "score": 8000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-20 22:04:19"
     },
     {
       "keyword": "doomsday post credit scene",
@@ -72,11 +72,25 @@
       "timestamp": "2026-12-23 23:45:36"
     },
     {
-      "keyword": "indiana vs byu",
-      "score": 6000000,
+      "keyword": "fast food open on christmas day",
+      "score": 5000000,
+      "traffic_numeric": 5000000,
+      "category": "其他",
+      "timestamp": "2026-12-26 06:47:48"
+    },
+    {
+      "keyword": "walmart hours today",
+      "score": 5000000,
+      "traffic_numeric": 5000000,
+      "category": "其他",
+      "timestamp": "2026-12-26 13:53:24"
+    },
+    {
+      "keyword": "packers vs bears",
+      "score": 5000000,
       "traffic_numeric": 2000000,
       "category": "体育",
-      "timestamp": "2026-12-20 12:57:20"
+      "timestamp": "2026-12-26 13:53:24"
     },
     {
       "keyword": "is walmart open on christmas day",
@@ -84,13 +98,6 @@
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-25 19:09:06"
-    },
-    {
-      "keyword": "fast food open on christmas day",
-      "score": 5000000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-12-26 06:47:48"
     },
     {
       "keyword": "nick cannon",
@@ -114,11 +121,25 @@
       "timestamp": "2026-12-20 12:57:20"
     },
     {
-      "keyword": "lions vs vikings",
+      "keyword": "jake paul",
+      "score": 4200000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-26 13:53:24"
+    },
+    {
+      "keyword": "indiana vs byu",
       "score": 4000000,
       "traffic_numeric": 1000000,
       "category": "体育",
-      "timestamp": "2026-12-22 14:51:50"
+      "timestamp": "2026-12-20 12:57:20"
+    },
+    {
+      "keyword": "bills vs broncos",
+      "score": 4000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-26 13:53:24"
     },
     {
       "keyword": "miami vs texas tech",
@@ -128,11 +149,18 @@
       "timestamp": "2026-12-20 22:04:19"
     },
     {
-      "keyword": "lee majors",
+      "keyword": "rams vs seahawks",
+      "score": 4000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-26 13:53:24"
+    },
+    {
+      "keyword": "lions vs vikings",
       "score": 4000000,
       "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-20 05:52:40"
+      "category": "体育",
+      "timestamp": "2026-12-22 14:51:50"
     },
     {
       "keyword": "norad santa tracker",
@@ -149,13 +177,6 @@
       "timestamp": "2026-12-24 06:55:37"
     },
     {
-      "keyword": "avengers secret wars",
-      "score": 3500000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-21 06:30:07"
-    },
-    {
       "keyword": "santa tracker",
       "score": 3200000,
       "traffic_numeric": 2000000,
@@ -170,13 +191,6 @@
       "timestamp": "2026-12-20 22:04:19"
     },
     {
-      "keyword": "jake paul",
-      "score": 3200000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-26 06:47:48"
-    },
-    {
       "keyword": "cowboys vs rams",
       "score": 3200000,
       "traffic_numeric": 1000000,
@@ -184,37 +198,23 @@
       "timestamp": "2026-12-22 01:01:32"
     },
     {
-      "keyword": "packers vs bears",
+      "keyword": "avengers secret wars",
       "score": 3000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-26 06:47:48"
-    },
-    {
-      "keyword": "boise state vs texas",
-      "score": 2200000,
       "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-20 12:57:20"
+      "category": "其他",
+      "timestamp": "2026-12-21 06:30:07"
     },
     {
-      "keyword": "who dies in doomsday",
-      "score": 2200000,
-      "traffic_numeric": 200000,
+      "keyword": "lee majors",
+      "score": 3000000,
+      "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-22 23:41:47"
-    },
-    {
-      "keyword": "doomsday box office",
-      "score": 2200000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-24 06:55:37"
+      "timestamp": "2026-12-20 05:52:40"
     }
   ],
   "category_stats": {
-    "其他": 87,
-    "体育": 57,
+    "其他": 86,
+    "体育": 55,
     "娱乐/生活": 9,
     "科技/AI": 8,
     "金融/商业": 3

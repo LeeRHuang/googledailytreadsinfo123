@@ -1,19 +1,26 @@
 {
-  "last_updated": "2026-12-27 14:11:18",
+  "last_updated": "2026-12-27 22:51:36",
   "trends": [
     {
       "keyword": "clint eastwood",
-      "score": 62000000,
+      "score": 67000000,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-27 14:11:18"
+      "timestamp": "2026-12-27 22:51:36"
     },
     {
       "keyword": "christmas 2026",
-      "score": 22700006,
+      "score": 22700007,
       "traffic_numeric": 5000000,
       "category": "其他",
-      "timestamp": "2026-12-27 14:11:18"
+      "timestamp": "2026-12-27 22:51:36"
+    },
+    {
+      "keyword": "bills vs broncos",
+      "score": 12000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-27 22:51:36"
     },
     {
       "keyword": "trump accounts",
@@ -23,46 +30,32 @@
       "timestamp": "2026-12-27 14:11:18"
     },
     {
-      "keyword": "bills vs broncos",
-      "score": 10000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-27 14:11:18"
-    },
-    {
-      "keyword": "doomsday reviews",
-      "score": 10000000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-12-22 01:01:32"
-    },
-    {
-      "keyword": "doomsday",
-      "score": 10000000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-12-21 06:30:07"
-    },
-    {
       "keyword": "packers vs bears",
-      "score": 9000000,
+      "score": 10000000,
       "traffic_numeric": 2000000,
       "category": "体育",
-      "timestamp": "2026-12-27 14:11:18"
+      "timestamp": "2026-12-27 22:51:36"
     },
     {
       "keyword": "rams vs seahawks",
-      "score": 8000000,
+      "score": 9000000,
       "traffic_numeric": 2000000,
       "category": "体育",
-      "timestamp": "2026-12-27 14:11:18"
+      "timestamp": "2026-12-27 22:51:36"
     },
     {
       "keyword": "harry potter tv series",
-      "score": 7700000,
+      "score": 8700000,
       "traffic_numeric": 2000000,
       "category": "娱乐/生活",
-      "timestamp": "2026-12-27 14:11:18"
+      "timestamp": "2026-12-27 22:51:36"
+    },
+    {
+      "keyword": "doomsday reviews",
+      "score": 8000000,
+      "traffic_numeric": 5000000,
+      "category": "其他",
+      "timestamp": "2026-12-22 01:01:32"
     },
     {
       "keyword": "jake paul",
@@ -79,11 +72,11 @@
       "timestamp": "2026-12-23 23:45:36"
     },
     {
-      "keyword": "bears vs bills",
-      "score": 6000000,
+      "keyword": "commanders vs vikings",
+      "score": 5000000,
       "traffic_numeric": 2000000,
       "category": "体育",
-      "timestamp": "2026-12-21 16:20:43"
+      "timestamp": "2026-12-27 22:51:36"
     },
     {
       "keyword": "walmart hours today",
@@ -91,6 +84,13 @@
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-26 13:53:24"
+    },
+    {
+      "keyword": "doomsday",
+      "score": 5000000,
+      "traffic_numeric": 5000000,
+      "category": "其他",
+      "timestamp": "2026-12-21 06:30:07"
     },
     {
       "keyword": "fast food open on christmas day",
@@ -107,11 +107,18 @@
       "timestamp": "2026-12-25 19:09:06"
     },
     {
-      "keyword": "nick cannon",
-      "score": 4700000,
-      "traffic_numeric": 500000,
+      "keyword": "bengals vs colts",
+      "score": 5000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-27 22:51:36"
+    },
+    {
+      "keyword": "werewulf",
+      "score": 4900000,
+      "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-25 07:13:59"
+      "timestamp": "2026-12-27 22:51:36"
     },
     {
       "keyword": "walmart christmas eve hours",
@@ -121,11 +128,18 @@
       "timestamp": "2026-12-25 07:13:59"
     },
     {
-      "keyword": "bengals vs colts",
+      "keyword": "nick cannon",
+      "score": 4500000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-25 07:13:59"
+    },
+    {
+      "keyword": "norad santa tracker",
       "score": 4000000,
       "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-27 14:11:18"
+      "category": "其他",
+      "timestamp": "2026-12-26 06:47:48"
     },
     {
       "keyword": "doomsday post credit scene",
@@ -142,25 +156,18 @@
       "timestamp": "2026-12-22 14:51:50"
     },
     {
-      "keyword": "norad santa tracker",
+      "keyword": "bears vs bills",
       "score": 4000000,
       "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-12-26 06:47:48"
+      "category": "体育",
+      "timestamp": "2026-12-21 16:20:43"
     },
     {
-      "keyword": "bucky irving",
+      "keyword": "zaire franklin",
       "score": 4000000,
       "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-22 01:01:32"
-    },
-    {
-      "keyword": "werewulf",
-      "score": 3900000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-27 14:11:18"
+      "category": "科技/AI",
+      "timestamp": "2026-12-27 22:51:36"
     },
     {
       "keyword": "frankie valli",
@@ -177,10 +184,24 @@
       "timestamp": "2026-12-25 07:13:59"
     },
     {
-      "keyword": "cowboys vs rams",
-      "score": 3200000,
+      "keyword": "76ers vs lakers",
+      "score": 3000000,
       "traffic_numeric": 1000000,
       "category": "体育",
+      "timestamp": "2026-12-26 22:39:26"
+    },
+    {
+      "keyword": "cowboys vs rams",
+      "score": 3000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-22 01:01:32"
+    },
+    {
+      "keyword": "bucky irving",
+      "score": 3000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
       "timestamp": "2026-12-22 01:01:32"
     },
     {
@@ -189,33 +210,12 @@
       "traffic_numeric": 1000000,
       "category": "体育",
       "timestamp": "2026-12-26 13:53:24"
-    },
-    {
-      "keyword": "76ers vs lakers",
-      "score": 3000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-26 22:39:26"
-    },
-    {
-      "keyword": "zaire franklin",
-      "score": 3000000,
-      "traffic_numeric": 1000000,
-      "category": "科技/AI",
-      "timestamp": "2026-12-27 14:11:18"
-    },
-    {
-      "keyword": "commanders vs vikings",
-      "score": 3000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-27 14:11:18"
     }
   ],
   "category_stats": {
     "其他": 81,
-    "体育": 50,
-    "娱乐/生活": 9,
+    "体育": 51,
+    "娱乐/生活": 10,
     "科技/AI": 8,
     "金融/商业": 1
   },

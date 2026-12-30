@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-29 20:34:55",
+  "last_updated": "2026-12-30 07:25:58",
   "trends": [
     {
       "keyword": "clint eastwood",
-      "score": 77000000,
+      "score": 75000000,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-28 23:04:25"
     },
     {
       "keyword": "christmas 2026",
-      "score": 22700011,
+      "score": 22500011,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-29 20:34:55"
     },
     {
       "keyword": "harry potter tv series",
-      "score": 16700000,
+      "score": 18700000,
       "traffic_numeric": 2000000,
       "category": "娱乐/生活",
-      "timestamp": "2026-12-29 20:34:55"
+      "timestamp": "2026-12-30 07:25:58"
     },
     {
       "keyword": "bills vs broncos",
@@ -37,18 +37,32 @@
       "timestamp": "2026-12-29 20:34:55"
     },
     {
-      "keyword": "trump accounts",
-      "score": 10500000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-27 14:11:18"
-    },
-    {
       "keyword": "packers vs bears",
       "score": 10000000,
       "traffic_numeric": 2000000,
       "category": "体育",
       "timestamp": "2026-12-27 22:51:36"
+    },
+    {
+      "keyword": "werewulf",
+      "score": 9900000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-30 07:25:58"
+    },
+    {
+      "keyword": "cuba",
+      "score": 9100000,
+      "traffic_numeric": 2000000,
+      "category": "其他",
+      "timestamp": "2026-12-30 07:25:58"
+    },
+    {
+      "keyword": "trump accounts",
+      "score": 9000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-27 14:11:18"
     },
     {
       "keyword": "rams vs seahawks",
@@ -58,25 +72,11 @@
       "timestamp": "2026-12-27 22:51:36"
     },
     {
-      "keyword": "werewulf",
-      "score": 8900000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-29 20:34:55"
-    },
-    {
       "keyword": "jake paul",
       "score": 7200000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-27 14:11:18"
-    },
-    {
-      "keyword": "cuba",
-      "score": 7100000,
-      "traffic_numeric": 2000000,
-      "category": "其他",
-      "timestamp": "2026-12-29 20:34:55"
     },
     {
       "keyword": "49ers vs chiefs",
@@ -100,20 +100,6 @@
       "timestamp": "2026-12-26 13:53:24"
     },
     {
-      "keyword": "commanders vs vikings",
-      "score": 5000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-27 22:51:36"
-    },
-    {
-      "keyword": "fast food open on christmas day",
-      "score": 5000000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-12-26 06:47:48"
-    },
-    {
       "keyword": "is walmart open on christmas day",
       "score": 5000000,
       "traffic_numeric": 5000000,
@@ -126,6 +112,20 @@
       "traffic_numeric": 2000000,
       "category": "体育",
       "timestamp": "2026-12-27 22:51:36"
+    },
+    {
+      "keyword": "commanders vs vikings",
+      "score": 5000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-27 22:51:36"
+    },
+    {
+      "keyword": "fast food open on christmas day",
+      "score": 5000000,
+      "traffic_numeric": 5000000,
+      "category": "其他",
+      "timestamp": "2026-12-26 06:47:48"
     },
     {
       "keyword": "walmart christmas eve hours",
@@ -142,20 +142,6 @@
       "timestamp": "2026-12-26 06:47:48"
     },
     {
-      "keyword": "patriots vs chiefs",
-      "score": 4000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-23 23:45:36"
-    },
-    {
-      "keyword": "nick cannon",
-      "score": 3700000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-25 07:13:59"
-    },
-    {
       "keyword": "cliff booth",
       "score": 3400000,
       "traffic_numeric": 500000,
@@ -170,18 +156,18 @@
       "timestamp": "2026-12-25 07:13:59"
     },
     {
-      "keyword": "texans vs eagles",
-      "score": 3000000,
-      "traffic_numeric": 1000000,
-      "category": "体育",
-      "timestamp": "2026-12-26 13:53:24"
-    },
-    {
       "keyword": "76ers vs lakers",
       "score": 3000000,
       "traffic_numeric": 1000000,
       "category": "体育",
       "timestamp": "2026-12-26 22:39:26"
+    },
+    {
+      "keyword": "texans vs eagles",
+      "score": 3000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-26 13:53:24"
     },
     {
       "keyword": "jaguars vs cowboys",
@@ -191,6 +177,13 @@
       "timestamp": "2026-12-29 07:51:06"
     },
     {
+      "keyword": "nick cannon",
+      "score": 2700000,
+      "traffic_numeric": 500000,
+      "category": "其他",
+      "timestamp": "2026-12-25 07:13:59"
+    },
+    {
       "keyword": "patriots vs jets",
       "score": 2500000,
       "traffic_numeric": 1000000,
@@ -198,25 +191,32 @@
       "timestamp": "2026-12-28 23:04:25"
     },
     {
-      "keyword": "frankie valli",
-      "score": 2500000,
-      "traffic_numeric": 500000,
-      "category": "其他",
-      "timestamp": "2026-12-24 06:55:37"
-    },
-    {
       "keyword": "amanda bynes",
-      "score": 2300000,
+      "score": 2100000,
       "traffic_numeric": 200000,
       "category": "其他",
       "timestamp": "2026-12-27 06:41:04"
+    },
+    {
+      "keyword": "patriots vs chiefs",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-23 23:45:36"
+    },
+    {
+      "keyword": "giants vs lions",
+      "score": 2000000,
+      "traffic_numeric": 1000000,
+      "category": "体育",
+      "timestamp": "2026-12-29 20:34:55"
     }
   ],
   "category_stats": {
-    "其他": 91,
-    "体育": 49,
+    "其他": 86,
+    "体育": 56,
     "娱乐/生活": 10,
-    "科技/AI": 6,
+    "科技/AI": 7,
     "金融/商业": 1
   },
   "insights": [

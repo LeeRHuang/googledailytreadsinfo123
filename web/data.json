@@ -1,16 +1,16 @@
 {
-  "last_updated": "2027-01-01 07:49:18",
+  "last_updated": "2027-01-01 20:34:39",
   "trends": [
     {
       "keyword": "clint eastwood",
-      "score": 45000000,
+      "score": 40000000,
       "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-28 23:04:25"
     },
     {
       "keyword": "harry potter tv series",
-      "score": 20500000,
+      "score": 20000000,
       "traffic_numeric": 2000000,
       "category": "娱乐/生活",
       "timestamp": "2026-12-30 23:41:29"
@@ -37,18 +37,18 @@
       "timestamp": "2026-12-27 22:51:36"
     },
     {
-      "keyword": "packers vs bears",
-      "score": 10000000,
-      "traffic_numeric": 2000000,
-      "category": "体育",
-      "timestamp": "2026-12-27 22:51:36"
-    },
-    {
       "keyword": "werewulf",
-      "score": 9700000,
+      "score": 9500000,
       "traffic_numeric": 1000000,
       "category": "其他",
       "timestamp": "2026-12-30 07:25:58"
+    },
+    {
+      "keyword": "packers vs bears",
+      "score": 9000000,
+      "traffic_numeric": 2000000,
+      "category": "体育",
+      "timestamp": "2026-12-27 22:51:36"
     },
     {
       "keyword": "rams vs seahawks",
@@ -65,11 +65,11 @@
       "timestamp": "2026-12-29 07:51:06"
     },
     {
-      "keyword": "jake paul",
-      "score": 6000000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-27 14:11:18"
+      "keyword": "new year's eve",
+      "score": 6050000,
+      "traffic_numeric": 2000000,
+      "category": "娱乐/生活",
+      "timestamp": "2027-01-01 20:34:39"
     },
     {
       "keyword": "clint eastwood movies",
@@ -79,25 +79,11 @@
       "timestamp": "2026-12-29 20:34:55"
     },
     {
-      "keyword": "christmas 2026",
-      "score": 5000010,
-      "traffic_numeric": 5000000,
+      "keyword": "draymond green",
+      "score": 5700000,
+      "traffic_numeric": 1000000,
       "category": "其他",
-      "timestamp": "2026-12-29 20:34:55"
-    },
-    {
-      "keyword": "is walmart open on christmas day",
-      "score": 5000000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-12-25 19:09:06"
-    },
-    {
-      "keyword": "fast food open on christmas day",
-      "score": 5000000,
-      "traffic_numeric": 5000000,
-      "category": "其他",
-      "timestamp": "2026-12-26 06:47:48"
+      "timestamp": "2027-01-01 20:34:39"
     },
     {
       "keyword": "bengals vs colts",
@@ -105,6 +91,13 @@
       "traffic_numeric": 2000000,
       "category": "体育",
       "timestamp": "2026-12-27 22:51:36"
+    },
+    {
+      "keyword": "jake paul",
+      "score": 5000000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-27 14:11:18"
     },
     {
       "keyword": "commanders vs vikings",
@@ -121,39 +114,18 @@
       "timestamp": "2026-12-26 13:53:24"
     },
     {
-      "keyword": "draymond green",
-      "score": 4700000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2027-01-01 07:49:18"
-    },
-    {
-      "keyword": "new year's eve",
-      "score": 4050000,
-      "traffic_numeric": 2000000,
-      "category": "娱乐/生活",
-      "timestamp": "2027-01-01 07:49:18"
-    },
-    {
-      "keyword": "norad santa tracker",
-      "score": 4000000,
-      "traffic_numeric": 2000000,
+      "keyword": "fast food open on christmas day",
+      "score": 5000000,
+      "traffic_numeric": 5000000,
       "category": "其他",
       "timestamp": "2026-12-26 06:47:48"
     },
     {
-      "keyword": "trump accounts",
-      "score": 3500000,
-      "traffic_numeric": 1000000,
-      "category": "其他",
-      "timestamp": "2026-12-27 14:11:18"
-    },
-    {
       "keyword": "miami vs utah",
-      "score": 3100000,
+      "score": 3600000,
       "traffic_numeric": 1000000,
       "category": "体育",
-      "timestamp": "2027-01-01 07:49:18"
+      "timestamp": "2027-01-01 20:34:39"
     },
     {
       "keyword": "jaguars vs cowboys",
@@ -184,6 +156,13 @@
       "timestamp": "2026-12-28 23:04:25"
     },
     {
+      "keyword": "trump accounts",
+      "score": 2500000,
+      "traffic_numeric": 1000000,
+      "category": "其他",
+      "timestamp": "2026-12-27 14:11:18"
+    },
+    {
       "keyword": "giants vs lions",
       "score": 2000000,
       "traffic_numeric": 1000000,
@@ -191,11 +170,25 @@
       "timestamp": "2026-12-29 20:34:55"
     },
     {
-      "keyword": "texans vs eagles",
+      "keyword": "ravens vs bengals",
       "score": 2000000,
       "traffic_numeric": 1000000,
       "category": "体育",
-      "timestamp": "2026-12-26 13:53:24"
+      "timestamp": "2027-01-01 20:34:39"
+    },
+    {
+      "keyword": "norad santa tracker",
+      "score": 2000000,
+      "traffic_numeric": 2000000,
+      "category": "其他",
+      "timestamp": "2026-12-26 06:47:48"
+    },
+    {
+      "keyword": "is walmart open on new year's day",
+      "score": 1700000,
+      "traffic_numeric": 1000000,
+      "category": "娱乐/生活",
+      "timestamp": "2027-01-01 20:34:39"
     },
     {
       "keyword": "harry potter tv series cast",
@@ -203,6 +196,13 @@
       "traffic_numeric": 200000,
       "category": "娱乐/生活",
       "timestamp": "2026-12-31 07:32:57"
+    },
+    {
+      "keyword": "happy new year 2027",
+      "score": 1500000,
+      "traffic_numeric": 1000000,
+      "category": "科技/AI",
+      "timestamp": "2027-01-01 20:34:39"
     },
     {
       "keyword": "emily in paris",
@@ -213,9 +213,9 @@
     }
   ],
   "category_stats": {
-    "其他": 79,
+    "其他": 77,
     "体育": 69,
-    "娱乐/生活": 13,
+    "娱乐/生活": 14,
     "科技/AI": 10
   },
   "insights": [
